@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f4f2">
+  <title>KotobaClip · Issue tracker</title>
+  <style>
+    :root{color-scheme:light;--ink:#282b35;--muted:#71727d;--line:#e8e5e3;--paper:#fff;--bg:#f7f4f2;--accent:#526a83;--accentbg:#edf3f8;--green:#26785a;--greenbg:#eaf7f0;--amber:#9a650c;--amberbg:#fff5df}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{max-width:1180px;margin:auto;padding:34px 24px 60px}a{color:var(--accent)}.top{display:flex;align-items:center;gap:12px;color:var(--accent);font-weight:700}.mark{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;background:var(--accentbg);font-size:19px}
+    h1{font-size:clamp(27px,4vw,38px);line-height:1.15;margin:24px 0 8px;letter-spacing:-.04em}.sub{color:var(--muted);margin:0 0 24px}.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.card,.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px}.card{padding:17px}.label{font-size:12px;color:var(--muted);font-weight:650}.num{font-size:28px;font-weight:750;margin-top:5px}
+    .panel{padding:22px;margin-top:22px}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}.panel h2{font-size:19px;margin:0}input,select{border:1px solid var(--line);border-radius:10px;background:#fff;padding:10px 12px;color:var(--ink);font:inherit}input{min-width:min(260px,48vw)}.filters{display:flex;gap:8px}
+    .scope-switch{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.scope-btn{border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);padding:8px 12px;font:inherit;font-size:13px;font-weight:650;cursor:pointer}.scope-btn.active,.scope-btn[aria-pressed="true"]{background:var(--accentbg);border-color:#bacada;color:var(--accent)}.scope-btn:focus-visible{outline:3px solid #f3a56b;outline-offset:2px}
+    .tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:790px}th{text-align:left;font-size:11px;color:var(--muted);letter-spacing:.08em;padding:12px;border-bottom:1px solid var(--line)}td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}.id{font-size:11px;color:var(--accent);font-weight:750;letter-spacing:.06em}.title{font-weight:680;margin:3px 0}.detail{font-size:13px;color:var(--muted);max-width:560px}.pill{display:inline-block;border-radius:99px;padding:4px 9px;font-size:12px;font-weight:650;background:var(--amberbg);color:var(--amber);white-space:nowrap}.pill.closed{background:var(--greenbg);color:var(--green)}.pill.wip{background:var(--accentbg);color:var(--accent)}.progress{display:flex;align-items:center;gap:8px;white-space:nowrap}.bar{width:70px;height:7px;background:#eee;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}details{border-top:1px solid var(--line);padding:16px 0}details:first-of-type{border-top:0}summary{font-weight:700;cursor:pointer}.body{color:#51525e;font-size:14px;padding:8px 0 0 18px}.body p{margin:8px 0}.footer{font-size:13px;color:var(--muted);margin-top:20px}
+    @media(max-width:700px){main{padding:22px 14px 40px}.cards{grid-template-columns:repeat(2,1fr)}.cards .card:last-child{grid-column:span 2}.panel{padding:16px}.panelhead{align-items:flex-start;flex-direction:column}.filters{display:flex;width:100%;gap:8px}.filters input{flex:1;min-width:0}.filters select{max-width:145px}}
+  </style>
+</head>
+<body>
+<main>
+  <div class="top"><span class="mark" aria-hidden="true">K</span><span>KotobaClip · issue tracker</span></div>
+  <h1>Project issue tracker</h1>
+  <p class="sub">Public progress tracker · Updated 2026-11-29.</p>
+  <section class="cards" id="summary" aria-label="Issue summary"></section>
+  <section class="panel" aria-labelledby="registerTitle">
+    <div class="panelhead"><h2 id="registerTitle">Active issues</h2><div class="filters"><input id="search" type="search" placeholder="Search issues" aria-label="Search issues"><select id="status" aria-label="Filter by status"><option value="all">All statuses</option><option>New</option><option>Work in progress</option><option>Closed</option></select></div></div>
+    <div class="scope-switch" role="group" aria-label="Issue history view">
+      <button type="button" id="scope-active" class="scope-btn active" aria-pressed="true">Active</button>
+      <button type="button" id="scope-archive" class="scope-btn" aria-pressed="false">Archive</button>
+      <button type="button" id="scope-all" class="scope-btn" aria-pressed="false">All</button>
+    </div>
+    <div class="tablewrap"><table><thead><tr><th>ISSUE</th><th>OWNER</th><th>STATUS</th><th>PROGRESS</th><th>OPENED</th><th>TIME SPENT</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+  <section class="panel" aria-labelledby="detailsTitle"><h2 id="detailsTitle">Issue details</h2><div id="details"></div><p class="footer">Progress moves in 10% steps. New = 0%; Closed = 100%. Time spent is shown as “Not recorded” when no reliable timer was kept.</p></section>
+</main>
+<script>
+const issues = [
+  {id:"FN-001",title:"Android project shell and initial screen",owner:"Codex",status:"Closed",progress:100,opened:"2026-11-29",duration:"Not recorded",evidence:"Kotlin/Compose app builds and launches on the OPPO A201OP running Android 11. The previous installed learning app remains installed.",impact:"Resolved: there is a separate installable Android app for implementation and device checks.",why:"Added the Gradle project, dark theme, and initial URL-entry screen; installed and launched the debug build on the phone.",estimate:"Complete."},
+  {id:"FN-002",title:"YouTube/TikTok URL validation and subtitle parsing",owner:"Codex",status:"Closed",progress:100,opened:"2026-11-29",duration:"Not recorded",evidence:"Unit tests cover standard and short YouTube links, TikTok canonical and short-share links, unsafe/unrelated URLs, SRT/VTT timestamps, multiline text, markup, entities, blank files, and malformed cues.",impact:"Resolved: supported links and timed transcript text can be validated and parsed locally.",why:"Added pure Kotlin URL and SRT/VTT parsers with focused unit coverage.",estimate:"Complete."},
+  {id:"FN-003",title:"Japanese readings, romaji, meanings, and translation",owner:"Codex",status:"Work in progress",progress:80,opened:"2026-11-29",duration:"Not recorded",evidence:"Kuromoji-based tokenization, kana readings, kana-to-romaji conversion, and ML Kit Japanese-to-English translation are implemented. Unit tests pass for 「夢がある。」 and translation failure fallback.",impact:"Learner annotations are available in code; the on-device translation model and lesson presentation still need end-to-end phone verification.",why:"Finish the lesson integration, verify ML Kit model availability/download behavior on the OPPO, and keep Japanese visible if translation fails.",estimate:"Remaining work is tracked under the lesson and phone verification issues."},
+  {id:"FN-004",title:"Official YouTube and TikTok players with playback time",owner:"Codex",status:"Closed",progress:100,opened:"2026-11-29",duration:"Not recorded",evidence:"On the OPPO, YouTube reported 3,316 ms while playing. The exact TikTok short link resolved to its official embed and reported 3,709 ms while playing. Platform controls and attribution remained visible.",impact:"Resolved: both official embeds can supply the playback clock used for timed caption highlighting.",why:"Added provider-specific embeds, a constrained time/state bridge, short-link redirect resolution, and cue clock logic. Manual verification used the connected phone.",estimate:"Complete."},
+  {id:"FN-005",title:"URL import and subtitle/transcript entry flow",owner:"Codex",status:"New",progress:0,opened:"2026-11-29",duration:"Not recorded",evidence:"The initial screen is present. File selection for SRT/VTT and Japanese text entry have not been integrated yet.",impact:"Learners cannot create a study lesson from a link and their transcript yet.",why:"Build the import screen, validate links, accept timed subtitle files or pasted Japanese text, and allow transcript correction.",estimate:"Planned."},
+  {id:"FN-006",title:"Synchronized learner-caption lesson screen",owner:"Codex",status:"New",progress:0,opened:"2026-11-29",duration:"Not recorded",evidence:"Parser, annotator, and player clock pieces exist; the learner-facing combined lesson screen is not implemented.",impact:"The app does not yet display readings, romaji, word meanings, English translation, and active timed captions together.",why:"Connect the official player clock to timed cues; show an untimed transcript without a playback highlight when no timestamps exist.",estimate:"Planned."},
+  {id:"FN-007",title:"Local lesson storage and saved-word review",owner:"Codex",status:"New",progress:0,opened:"2026-11-29",duration:"Not recorded",evidence:"Room database, saved lessons, tap-to-view word detail, and flashcard review are not implemented yet.",impact:"Lessons and saved vocabulary do not persist between launches yet.",why:"Add local persistence and a simple saved-word review screen without uploading transcript text.",estimate:"Planned."},
+  {id:"FN-008",title:"Confirm KotobaClip name availability before release",owner:"User + Codex",status:"Work in progress",progress:70,opened:"2026-11-29",duration:"Not recorded",evidence:"The user selected KotobaClip. A quick exact-match web search returned no results; this is not a trademark, app-store, or domain clearance.",impact:"KotobaClip is now the local app label; package/release metadata can still be finalized before distribution.",why:"Keep the name local while development is underway. Check relevant app stores, domains, and trademarks before a public release.",estimate:"Before public release."},
+  {id:"FN-009",title:"End-to-end OPPO verification and setup notes",owner:"Codex",status:"New",progress:0,opened:"2026-11-29",duration:"Not recorded",evidence:"Individual parser and player pieces have been verified; the complete import-to-caption-to-flashcard flow is not ready for device verification.",impact:"The completed product flow and its failure cases are not yet verified together on the target phone.",why:"Install the final debug build, verify import, annotation, sync, word saving, persistence, and graceful fallback, then document setup and limits.",estimate:"Planned."}
+];
+let trackerScope="active";
+const summary=document.querySelector("#summary");
+summary.innerHTML=[["Total tracked",issues.length],["Work in progress",issues.filter(x=>x.status==="Work in progress").length],["New",issues.filter(x=>x.status==="New").length],["Closed",issues.filter(x=>x.status==="Closed").length],["Time spent gaps",issues.filter(x=>x.duration==="Not recorded").length]].map(([label,count])=>`<article class="card"><div class="label">${label}</div><div class="num">${count}</div></article>`).join("");
+function render(){
+  const query=document.querySelector("#search").value.toLowerCase();
+  const status=document.querySelector("#status").value;
+  const inScope=issue=>trackerScope==="active"?issue.status!=="Closed":trackerScope==="archive"?issue.status==="Closed":true;
+  const filtered=issues.filter(issue=>inScope(issue)&&(status==="all"||issue.status===status)&&(issue.id+" "+issue.title+" "+issue.evidence).toLowerCase().includes(query));
+  document.querySelector("#registerTitle").textContent=trackerScope==="active"?"Active issues":trackerScope==="archive"?"Issue archive":"All issues";
+  document.querySelector("#rows").innerHTML=filtered.map(issue=>`<tr><td><div class="id">${issue.id}</div><div class="title">${issue.title}</div><div class="detail">${issue.evidence}</div></td><td>${issue.owner}</td><td><span class="pill ${issue.status==="Closed"?"closed":issue.status==="Work in progress"?"wip":""}">${issue.status}</span></td><td><div class="progress"><span class="bar"><i style="width:${issue.progress}%"></i></span>${issue.progress}%</div></td><td>${issue.opened}</td><td>${issue.duration}</td></tr>`).join("")||`<tr><td colspan="6">${trackerScope==="active"?"No open issues. Completed work is in the archive.":"No matching issues."}</td></tr>`;
+  document.querySelector("#details").innerHTML=filtered.map(issue=>`<details><summary>${issue.id} · ${issue.title}</summary><div class="body"><p><b>Impact:</b> ${issue.impact}</p><p><b>Current status:</b> ${issue.why}</p><p><b>Evidence / next step:</b> ${issue.evidence}</p><p><b>Estimate:</b> ${issue.estimate}</p></div></details>`).join("")||"<p>No matching issue details.</p>";
+  for(const [scope,label,predicate] of [["active","Active",x=>x.status!=="Closed"],["archive","Archive",x=>x.status==="Closed"],["all","All",()=>true]]){
+    const button=document.querySelector(`#scope-${scope}`);button.textContent=`${label} (${issues.filter(predicate).length})`;button.classList.toggle("active",trackerScope===scope);button.setAttribute("aria-pressed",String(trackerScope===scope));
+  }
+}
+document.querySelector("#search").addEventListener("input",render);
+document.querySelector("#status").addEventListener("change",render);
+document.querySelector("#scope-active").addEventListener("click",()=>{trackerScope="active";render()});
+document.querySelector("#scope-archive").addEventListener("click",()=>{trackerScope="archive";render()});
+document.querySelector("#scope-all").addEventListener("click",()=>{trackerScope="all";render()});
+render();
+</script>
+</body>
+</html>
