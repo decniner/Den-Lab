@@ -1054,13 +1054,13 @@
     "saucony-jp:8755760005272:46733488685208": {
       "sale_price": "7920",
       "reference_price": "26400",
-      "sent_at": "2026-11-22T10:50:04+09:00",
+      "sent_at": "2026-11-29T11:48:04+09:00",
       "url": "https://saucony.jp/products/womens-triumph-23-n02?variant=46733488685208"
     },
     "saucony-jp:8596860797080:45827003875480": {
       "sale_price": "6600",
       "reference_price": "22000",
-      "sent_at": "2026-11-22T10:50:04+09:00",
+      "sent_at": "2026-11-29T11:48:04+09:00",
       "url": "https://saucony.jp/products/womens-ride-18-n02?variant=45827003875480"
     },
     "saucony-jp:8596863680664:45827023569048": {
@@ -1072,19 +1072,19 @@
     "saucony-jp:8596871413912:45827095560344": {
       "sale_price": "6270",
       "reference_price": "20900",
-      "sent_at": "2026-11-22T10:50:04+09:00",
+      "sent_at": "2026-11-29T11:48:04+09:00",
       "url": "https://saucony.jp/products/gripper-s?variant=45827095560344"
     },
     "saucony-jp:8596866793624:45827055779992": {
       "sale_price": "5280",
       "reference_price": "17600",
-      "sent_at": "2026-11-22T10:50:04+09:00",
+      "sent_at": "2026-11-29T11:48:04+09:00",
       "url": "https://saucony.jp/products/trainer-80-original-n02?variant=45827055779992"
     },
     "saucony-jp:8596866924696:45827058598040": {
       "sale_price": "5115",
       "reference_price": "17050",
-      "sent_at": "2026-11-22T10:50:04+09:00",
+      "sent_at": "2026-11-29T11:48:04+09:00",
       "url": "https://saucony.jp/products/trainer-80-n02?variant=45827058598040"
     },
     "saucony-jp:8596871872664:45827098738840": {
@@ -1320,6 +1320,12 @@
       "reference_price": "21450",
       "sent_at": "2026-11-28T12:42:27+09:00",
       "url": "https://saucony.jp/products/mens-guide-18-n02?variant=45827019669656"
+    },
+    "saucony-jp:8756884504728:49332600995992": {
+      "sale_price": "8250",
+      "reference_price": "27500",
+      "sent_at": "2026-11-29T11:48:04+09:00",
+      "url": "https://saucony.jp/products/mens-hurricane-25-n02?variant=49332600995992"
     }
   },
   "last_digest": {
