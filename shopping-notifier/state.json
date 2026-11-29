@@ -208,7 +208,7 @@
     "phenixstore-com:8720368337200:46824032928048": {
       "sale_price": "1332",
       "reference_price": "3600",
-      "sent_at": "2026-11-22T10:50:06+09:00",
+      "sent_at": "2026-11-29T11:48:05+09:00",
       "url": "https://phenixstore.com/products/esw23hw50?variant=46824032928048"
     },
     "phenixstore-com:9578701553968:49016135745840": {
@@ -514,7 +514,7 @@
     "phenixstore-com:8342010429744:45140288831792": {
       "sale_price": "4810",
       "reference_price": "13000",
-      "sent_at": "2026-11-22T10:50:06+09:00",
+      "sent_at": "2026-11-29T11:48:05+09:00",
       "url": "https://phenixstore.com/products/esa88wz55rc?variant=45140288831792"
     },
     "brooksrunning-co-jp:8897616380201:47369879355689": {
@@ -1090,7 +1090,7 @@
     "saucony-jp:8596871872664:45827098738840": {
       "sale_price": "21120",
       "reference_price": "52800",
-      "sent_at": "2026-11-22T10:50:06+09:00",
+      "sent_at": "2026-11-29T11:48:05+09:00",
       "url": "https://saucony.jp/products/endorphin-elite-2-s-n02?variant=45827098738840"
     },
     "saucony-jp:8596863680664:45827023601816": {
@@ -1326,12 +1326,18 @@
       "reference_price": "27500",
       "sent_at": "2026-11-29T11:48:04+09:00",
       "url": "https://saucony.jp/products/mens-hurricane-25-n02?variant=49332600995992"
+    },
+    "saucony-jp:8596881014936:45827130359960": {
+      "sale_price": "8580",
+      "reference_price": "21450",
+      "sent_at": "2026-11-29T11:48:05+09:00",
+      "url": "https://saucony.jp/products/womens-guide-18-n02?variant=45827130359960"
     }
   },
   "last_digest": {
-    "date": "2026-11-28",
-    "coverage_key": "6a489551a52422ecb3697909fc6633fbe5c2d0d9b4bd2e2d776867c1c59ddce5",
-    "completed_at": "2026-11-28T12:42:27+09:00",
-    "digest_hash": "88e306e74edf7fe83d703edfc136a66faec90ff1015f744e95c00ac010bc71fd"
+    "date": "2026-11-29",
+    "coverage_key": "8fe736e86dbd1de03226cc8b78fc11bf102ec53d75e1fe5dff111988b34fac99",
+    "completed_at": "2026-11-29T11:48:05+09:00",
+    "digest_hash": "2b059a91a2f0a690f7b239c8b8690f026b610f56a2b232a63c2df8ab0911ff33"
   }
 }
