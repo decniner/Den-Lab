@@ -81,10 +81,10 @@
 - `JapaneseAnnotator.annotate(cue: CaptionCue): suspend AnnotatedCue`.
 - `AnnotatedToken(surface: String, reading: String, romaji: String, gloss: String?)`; `AnnotatedCue(cue: CaptionCue, tokens: List<AnnotatedToken>, translation: String?)`.
 
-- [ ] Test a known Japanese phrase for token surfaces/readings/romaji, and test that unknown tokens do not discard the cue.
-- [ ] Test translation success and failure using a fake `SentenceTranslator`.
+- [ ] Test a known Japanese phrase such as 「夢がある。」 for token surfaces/readings/romaji/glosses, and test that unknown tokens do not discard the cue.
+- [ ] Test sentence and single-token translation success/failure using a fake `TextTranslator`.
 - [ ] Implement tokenization/readings with Kuromoji IPADIC and kana-to-romaji conversion.
-- [ ] Implement Japanese-to-English cue translation with ML Kit; handle model download and failure without hiding Japanese text.
+- [ ] Implement Japanese-to-English translation with ML Kit for both full cue translations and isolated token glosses; handle model download/failure without hiding Japanese text.
 - [ ] Run the focused unit tests.
 
 ### Task 4: Embedded players and playback clock
