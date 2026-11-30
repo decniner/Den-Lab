@@ -59,6 +59,7 @@ class OverlayService : Service() {
         val label = TextView(this).apply { text = "DroidMacro ready"; setTextColor(-1); textSize = 12f; setPadding(4, 2, 4, 4) }; status = label
         header.addView(label, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
         button(header, "Hide") { hidePanel() }
+        button(header, "Close") { closeOverlay() }
         box.addView(header)
         val row = LinearLayout(this)
         button(row, "Play") { selectedMacroId?.let(::startMacro) ?: run { status?.text = "Choose a macro in DroidMacro" } }
@@ -135,6 +136,17 @@ class OverlayService : Service() {
         if (!gesturePending) runner?.cancel()
         status?.text=if (gesturePending) "Stopping after current tap" else "Stopped"
         if (!gesturePending) panel?.visibility=if(handle==null) View.VISIBLE else View.GONE
+    }
+    private fun closeOverlay() {
+        stopMacro()
+        hideMarkers()
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            stopForeground(STOP_FOREGROUND_REMOVE)
+        } else {
+            @Suppress("DEPRECATION")
+            stopForeground(true)
+        }
+        stopSelf()
     }
     private fun toggleMarkers() { if (markers.isNotEmpty()) { hideMarkers(); return }; val count=3; repeat(count) { i ->
         val v = TextView(this).apply { text="✛"; textSize=38f; setTextColor(0xffff5555.toInt()); setBackgroundColor(0x44202020); gravity=Gravity.CENTER; contentDescription="Drag crosshair; tap to save target" }
