@@ -1,11 +1,11 @@
 package com.example.droidmacro
 
 import android.content.Intent
+import android.content.ComponentName
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.provider.Settings
-import android.view.accessibility.AccessibilityManager
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.*
@@ -30,8 +30,9 @@ class MainActivity : ComponentActivity() {
     private val store by lazy { MacroStore(this) }
     override fun onCreate(savedInstanceState: Bundle?) { super.onCreate(savedInstanceState); setContent { MaterialTheme { Home() } } }
     private fun accessibilityEnabled(): Boolean {
-        val manager=getSystemService(ACCESSIBILITY_SERVICE) as AccessibilityManager
-        return manager.getEnabledAccessibilityServiceList(android.accessibilityservice.AccessibilityServiceInfo.FEEDBACK_ALL_MASK).any { it.resolveInfo.serviceInfo.packageName==packageName && it.resolveInfo.serviceInfo.name.endsWith("MacroAccessibilityService") }
+        val enabled = Settings.Secure.getString(contentResolver, Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES).orEmpty()
+        val component = ComponentName(this, com.example.droidmacro.service.MacroAccessibilityService::class.java).flattenToString()
+        return enabled.split(':').any { it.equals(component, ignoreCase = true) }
     }
     @Composable private fun Home() {
         val macros by store.macros.collectAsState(initial=emptyList()); val scope= rememberCoroutineScope()
@@ -52,12 +53,51 @@ class MainActivity : ComponentActivity() {
     @Composable private fun PermissionCard(title:String,enabled:Boolean,onClick:()->Unit) { Card(Modifier.fillMaxWidth().padding(vertical=3.dp)) { Row(Modifier.padding(10.dp),horizontalArrangement=Arrangement.SpaceBetween) { Column(Modifier.weight(1f)){Text(title);Text(if(enabled)"Enabled" else "Required",color=if(enabled)MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error)}; if(!enabled) Button(onClick=onClick){Text("Open settings")} } } }
     @Composable private fun MacroEditor(initial:Macro,onDismiss:()->Unit,onSave:(Macro)->Unit) {
         var name by remember(initial.id){mutableStateOf(initial.name)};var start by remember(initial.id){mutableStateOf(initial.startDelaySeconds.toString())};var count by remember(initial.id){mutableStateOf(initial.repeatCount.toString())};var infinite by remember(initial.id){mutableStateOf(initial.infinite)};var steps by remember(initial.id){mutableStateOf(initial.steps)}
-        AlertDialog(onDismissRequest=onDismiss,title={Text("Edit macro")},text={ LazyColumn(Modifier.heightIn(max=560.dp)) {
-            item { OutlinedTextField(name,{name=it},label={Text("Name")});NumericField("start-${initial.id}",start,{start=it},"Start delay (seconds)");Row { Checkbox(infinite,{infinite=it});Text("Infinite loop",Modifier.padding(top=12.dp)) };if(!infinite) NumericField("count-${initial.id}",count,{count=it},"Repeat count",keyboardType=KeyboardType.Number) }
-            items(steps,key={it.id}) { s -> val index=steps.indexOfFirst{it.id==s.id}; Card(Modifier.fillMaxWidth().padding(vertical=4.dp)) { Column(Modifier.padding(8.dp)) { Text("Step ${index+1}"); Row { NumericField("${s.id}-x",s.x.toString(),{v->steps=steps.toMutableList().also{it[index]=s.copy(x=v.toIntOrNull()?:0)}},"X px",Modifier.weight(1f),KeyboardType.Number);NumericField("${s.id}-y",s.y.toString(),{v->steps=steps.toMutableList().also{it[index]=s.copy(y=v.toIntOrNull()?:0)}},"Y px",Modifier.weight(1f),KeyboardType.Number) };NumericField("${s.id}-delay",s.delayBeforeSeconds.toString(),{v->steps=steps.toMutableList().also{it[index]=s.copy(delayBeforeSeconds=v.toDoubleOrNull()?:0.0)}},"Delay before (s)");NumericField("${s.id}-duration",s.tapDurationMs.toString(),{v->steps=steps.toMutableList().also{it[index]=s.copy(tapDurationMs=v.toLongOrNull()?:50)}},"Tap duration (ms)",keyboardType=KeyboardType.Number); Row { OutlinedButton(onClick={ val p=getSharedPreferences("target",0); if(p.contains("x")) steps=steps.toMutableList().also{it[index]=s.copy(x=p.getInt("x",s.x),y=p.getInt("y",s.y))} }){Text("Use picked target")};TextButton(onClick={steps=steps.filterIndexed{ i,_->i!=index }}){Text("Remove")}; if(index>0) TextButton(onClick={steps=steps.toMutableList().also{list->val tmp=list[index];list[index]=list[index-1];list[index-1]=tmp}}){Text("↑") } } } }
+        AlertDialog(onDismissRequest=onDismiss,title={Text("Edit macro")},text={ LazyColumn(Modifier.heightIn(max=560.dp), verticalArrangement=Arrangement.spacedBy(10.dp)) {
+            item {
+                Card(Modifier.fillMaxWidth()) { Column(Modifier.padding(12.dp), verticalArrangement=Arrangement.spacedBy(6.dp)) {
+                    Text("Before the steps",style=MaterialTheme.typography.titleMedium)
+                    Text("My macro name is")
+                    OutlinedTextField(name,{name=it},modifier=Modifier.fillMaxWidth(),label={Text("Macro name")},singleLine=true)
+                    Text("It starts after this delay")
+                    NumericField("start-${initial.id}",start,{start=it},"Seconds",Modifier.fillMaxWidth())
+                    Row(verticalAlignment=androidx.compose.ui.Alignment.CenterVertically) {
+                        Checkbox(infinite,{infinite=it}); Text("Repeat forever",Modifier.padding(start=4.dp))
+                    }
+                    if (!infinite) {
+                        Text("Otherwise, repeat this macro")
+                        NumericField("count-${initial.id}",count,{count=it},"Number of loops",Modifier.fillMaxWidth(),KeyboardType.Number)
+                    }
+                } }
             }
-            item { Button(onClick={steps=steps+TapAction(200,400)}){Text("Add tap step")}; Button(onClick={ val i=Intent(this@MainActivity,OverlayService::class.java).setAction(OverlayService.ACTION_MARKERS);if(Settings.canDrawOverlays(this@MainActivity))ContextCompat.startForegroundService(this@MainActivity,i) }){Text("Open target picker") } }
-        } },confirmButton={TextButton(onClick={onSave(initial.copy(name=name.ifBlank{"Untitled"},startDelaySeconds=start.toDoubleOrNull()?:0.0,repeatCount=count.toIntOrNull()?:1,infinite=infinite,steps=steps))}){Text("Save")}},dismissButton={TextButton(onClick=onDismiss){Text("Cancel")}})
+            items(steps,key={it.id}) { s ->
+                val index=steps.indexOfFirst{it.id==s.id}
+                Card(Modifier.fillMaxWidth()) { Column(Modifier.padding(12.dp),verticalArrangement=Arrangement.spacedBy(6.dp)) {
+                    Text("Step ${index+1}",style=MaterialTheme.typography.titleMedium)
+                    Text(if(index==0) "Then tap these screen coordinates" else "Then tap these screen coordinates")
+                    Row {
+                        NumericField("${s.id}-x",s.x.toString(),{v->steps=steps.toMutableList().also{it[index]=s.copy(x=v.toIntOrNull()?:0)}},"X pixels",Modifier.weight(1f),KeyboardType.Number)
+                        Spacer(Modifier.width(8.dp))
+                        NumericField("${s.id}-y",s.y.toString(),{v->steps=steps.toMutableList().also{it[index]=s.copy(y=v.toIntOrNull()?:0)}},"Y pixels",Modifier.weight(1f),KeyboardType.Number)
+                    }
+                    OutlinedButton(onClick={ val p=getSharedPreferences("target",0); if(p.contains("x")) steps=steps.toMutableList().also{it[index]=s.copy(x=p.getInt("x",s.x),y=p.getInt("y",s.y))} }) { Text("Use picked coordinates") }
+                    Text("Wait this long before the tap")
+                    NumericField("${s.id}-delay",s.delayBeforeSeconds.toString(),{v->steps=steps.toMutableList().also{it[index]=s.copy(delayBeforeSeconds=v.toDoubleOrNull()?:0.0)}},"Seconds",Modifier.fillMaxWidth())
+                    Text("Tap duration")
+                    NumericField("${s.id}-duration",s.tapDurationMs.toString(),{v->steps=steps.toMutableList().also{it[index]=s.copy(tapDurationMs=v.toLongOrNull()?:50)}},"Milliseconds",Modifier.fillMaxWidth(),KeyboardType.Number)
+                    Row {
+                        TextButton(onClick={steps=steps.filterIndexed{ i,_->i!=index }}){Text("Remove step")}
+                        if(index>0) TextButton(onClick={steps=steps.toMutableList().also{list->val tmp=list[index];list[index]=list[index-1];list[index-1]=tmp}}){Text("Move up")}
+                    }
+                } }
+            }
+            item {
+                Column(verticalArrangement=Arrangement.spacedBy(6.dp)) {
+                    Button(onClick={steps=steps+TapAction(200,400)}){Text("Add another step")}
+                    OutlinedButton(onClick={ val i=Intent(this@MainActivity,OverlayService::class.java).setAction(OverlayService.ACTION_MARKERS);if(Settings.canDrawOverlays(this@MainActivity))ContextCompat.startForegroundService(this@MainActivity,i) }){Text("Open coordinate picker")}
+                }
+            }
+        } },confirmButton={TextButton(onClick={onSave(initial.copy(name=name.ifBlank{"Untitled"},startDelaySeconds=start.toDoubleOrNull()?:0.0,repeatCount=count.toIntOrNull()?:1,infinite=infinite,steps=steps))}){Text("Save macro")}},dismissButton={TextButton(onClick=onDismiss){Text("Cancel")}})
     }
     @Composable private fun NumericField(key:String,value:String,onValueChange:(String)->Unit,label:String,modifier:Modifier=Modifier,keyboardType:KeyboardType=KeyboardType.Decimal) {
         var text by remember(key) { mutableStateOf(TextFieldValue(value)) }

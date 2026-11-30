@@ -25,6 +25,7 @@ class OverlayService : Service() {
     private var runner: Job? = null
     private var paused = false
     private var stopped = false
+    private var gesturePending = false
     private var selectedMacroId: String? = null
     private var status: TextView? = null
     private var handle: View? = null
@@ -93,7 +94,11 @@ class OverlayService : Service() {
     }
     private fun button(row: LinearLayout, name: String, click: () -> Unit) { row.addView(Button(this).apply { text=name; textSize=10f; setPadding(2,0,2,0); setOnClickListener { click() } }) }
     private fun startMacro(id: String) {
-        selectedMacroId=id; runner?.cancel(); paused=false; runner = scope.launch {
+        selectedMacroId=id
+        // Do not start another runner while dispatchGesture is awaiting its callback.
+        // Cancelling that coroutine alone does not cancel the system-owned gesture.
+        if (runner?.isActive == true) { status?.text = "Already running · use Stop first"; return }
+        paused=false; runner = scope.launch {
             val macro = MacroStore(this@OverlayService).macros.first().firstOrNull { it.id == id } ?: return@launch
             if (macro.steps.isEmpty()) { status?.text = "Add a tap step first"; return@launch }
             stopped = false; var iteration = 0
@@ -110,7 +115,10 @@ class OverlayService : Service() {
                         while(stepDelay>0 && !stopped) { waitIfPaused(); val slice=minOf(100L,stepDelay); delay(slice); stepDelay-=slice }
                         if(stopped) break
                         hideMarkers(); panel?.visibility = View.GONE; handle?.visibility=View.GONE
-                        val ok = MacroAccessibilityService.instance?.tap(step.x, step.y, step.tapDurationMs) ?: false
+                        gesturePending = true
+                        val ok = try {
+                            MacroAccessibilityService.instance?.tap(step.x, step.y, step.tapDurationMs) ?: false
+                        } finally { gesturePending = false }
                         if(handle!=null) handle?.visibility=View.VISIBLE else panel?.visibility = View.VISIBLE
                         if (!ok) { status?.text = "Gesture failed"; return@launch }
                     }
@@ -120,7 +128,14 @@ class OverlayService : Service() {
         }
     }
     private suspend fun waitIfPaused() { while(paused && !stopped) delay(100) }
-    private fun stopMacro() { stopped=true; paused=false; runner?.cancel(); status?.text="Stopped"; panel?.visibility=if(handle==null) View.VISIBLE else View.GONE }
+    private fun stopMacro() {
+        stopped=true; paused=false
+        // Android can't revoke an already dispatched gesture. Keep the overlay
+        // hidden until its callback arrives, so it cannot cover the target mid-tap.
+        if (!gesturePending) runner?.cancel()
+        status?.text=if (gesturePending) "Stopping after current tap" else "Stopped"
+        if (!gesturePending) panel?.visibility=if(handle==null) View.VISIBLE else View.GONE
+    }
     private fun toggleMarkers() { if (markers.isNotEmpty()) { hideMarkers(); return }; val count=3; repeat(count) { i ->
         val v = TextView(this).apply { text="✛"; textSize=38f; setTextColor(0xffff5555.toInt()); setBackgroundColor(0x44202020); gravity=Gravity.CENTER; contentDescription="Drag crosshair; tap to save target" }
         val lp=WindowManager.LayoutParams(80,80,WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN,PixelFormat.TRANSLUCENT).apply { gravity=Gravity.TOP or Gravity.START; x=150+i*100; y=320 }
