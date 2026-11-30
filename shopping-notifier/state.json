@@ -1108,19 +1108,19 @@
     "saucony-jp:8596871184536:45827093561496": {
       "sale_price": "14080",
       "reference_price": "35200",
-      "sent_at": "2026-11-23T11:08:42+09:00",
+      "sent_at": "2026-11-30T12:06:06+09:00",
       "url": "https://saucony.jp/products/grid-x-ultra-s?variant=45827093561496"
     },
     "saucony-jp:8834445639832:47213865894040": {
       "sale_price": "14080",
       "reference_price": "35200",
-      "sent_at": "2026-11-23T11:08:42+09:00",
+      "sent_at": "2026-11-30T12:06:06+09:00",
       "url": "https://saucony.jp/products/grid-x-ultra-s-n02?variant=47213865894040"
     },
     "saucony-jp:8596859879576:45826996109464": {
       "sale_price": "13200",
       "reference_price": "33000",
-      "sent_at": "2026-11-23T11:08:42+09:00",
+      "sent_at": "2026-11-30T12:06:06+09:00",
       "url": "https://saucony.jp/products/womens-endorphin-pro-4-n02?variant=45826996109464"
     },
     "saucony-jp:8596861517976:45827009380504": {
@@ -1132,7 +1132,7 @@
     "saucony-jp:8861400105112:47312776069272": {
       "sale_price": "12760",
       "reference_price": "31900",
-      "sent_at": "2026-11-23T11:08:43+09:00",
+      "sent_at": "2026-11-30T12:06:06+09:00",
       "url": "https://saucony.jp/products/grid-aura-x-gtx-n02?variant=47312776069272"
     },
     "saucony-jp:8760498389144:46756634165400": {
@@ -1332,6 +1332,18 @@
       "reference_price": "21450",
       "sent_at": "2026-11-29T11:48:05+09:00",
       "url": "https://saucony.jp/products/womens-guide-18-n02?variant=45827130359960"
+    },
+    "saucony-jp:8756884504728:49332601061528": {
+      "sale_price": "8250",
+      "reference_price": "27500",
+      "sent_at": "2026-11-30T12:06:06+09:00",
+      "url": "https://saucony.jp/products/mens-hurricane-25-n02?variant=49332601061528"
+    },
+    "saucony-jp:8596861517976:45827009511576": {
+      "sale_price": "13200",
+      "reference_price": "33000",
+      "sent_at": "2026-11-30T12:06:06+09:00",
+      "url": "https://saucony.jp/products/mens-endorphin-pro-4-n02?variant=45827009511576"
     }
   },
   "last_digest": {
