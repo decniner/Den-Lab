@@ -154,19 +154,19 @@
     "toffyjapan:10341148459282:52224229409042": {
       "sale_price": "605",
       "reference_price": "3828",
-      "sent_at": "2026-11-24T14:45:26+09:00",
+      "sent_at": "2026-12-01T19:21:26+09:00",
       "url": "https://toffy.jp/products/cu-k-cm1-bfsbe?variant=52224229409042"
     },
     "toffyjapan:10095230255378:51142588825874": {
       "sale_price": "2200",
       "reference_price": "8800",
-      "sent_at": "2026-11-24T14:45:26+09:00",
+      "sent_at": "2026-12-01T19:21:26+09:00",
       "url": "https://toffy.jp/products/fn12?variant=51142588825874"
     },
     "toffyjapan:10095236743442:51142624706834": {
       "sale_price": "980",
       "reference_price": "3850",
-      "sent_at": "2026-11-24T14:45:26+09:00",
+      "sent_at": "2026-12-01T19:21:26+09:00",
       "url": "https://toffy.jp/products/fn19?variant=51142624706834"
     },
     "phenixstore-com:8342001811760:45140211990832": {
@@ -196,7 +196,7 @@
     "toffyjapan:10095232319762:51142601113874": {
       "sale_price": "1400",
       "reference_price": "3960",
-      "sent_at": "2026-11-24T14:45:26+09:00",
+      "sent_at": "2026-12-01T19:21:26+09:00",
       "url": "https://toffy.jp/products/hw-ds3?variant=51142601113874"
     },
     "phenixstore-com:8634451231024:46618175537456": {
@@ -970,7 +970,7 @@
     "championstore-jp:8129116995723:46325312684171": {
       "sale_price": "5060",
       "reference_price": "12650",
-      "sent_at": "2026-11-19T11:57:22+09:00",
+      "sent_at": "2026-12-01T19:21:26+09:00",
       "url": "https://championstore.jp/products/s22118?variant=46325312684171"
     },
     "boardriders-co-jp:10631285145881:52412801679641": {
@@ -1350,6 +1350,12 @@
       "reference_price": "20900",
       "sent_at": "2026-11-30T12:06:08+09:00",
       "url": "https://saucony.jp/products/womens-peregrine-15-n02?variant=46737784307864"
+    },
+    "championstore-jp:8129086193803:46324878442635": {
+      "sale_price": "5060",
+      "reference_price": "12650",
+      "sent_at": "2026-12-01T19:21:26+09:00",
+      "url": "https://championstore.jp/products/s11653?variant=46324878442635"
     }
   },
   "last_digest": {
