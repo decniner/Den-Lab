@@ -27,7 +27,9 @@ class OverlayService : Service() {
     private var stopped = false
     private var gesturePending = false
     private var selectedMacroId: String? = null
+    private var selectedMacroName: String? = null
     private var status: TextView? = null
+    private var macroTitle: TextView? = null
     private var handle: View? = null
     private var handleParams: WindowManager.LayoutParams? = null
     private var markers = mutableListOf<View>()
@@ -56,11 +58,13 @@ class OverlayService : Service() {
         val prefs = getSharedPreferences("overlay", Context.MODE_PRIVATE)
         val box = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(10, 8, 10, 8); setBackgroundColor(0xee202124.toInt()) }
         val header = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        val label = TextView(this).apply { text = "DroidMacro ready"; setTextColor(-1); textSize = 12f; setPadding(4, 2, 4, 4) }; status = label
-        header.addView(label, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
+        val title = TextView(this).apply { text = selectedMacroName ?: "DroidMacro"; setTextColor(-1); textSize = 12f; isSingleLine = true; setPadding(4, 2, 4, 4) }; macroTitle = title
+        header.addView(title, LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f))
         button(header, "Hide") { hidePanel() }
         button(header, "Close") { closeOverlay() }
         box.addView(header)
+        val label = TextView(this).apply { text = "Ready"; setTextColor(-1); textSize = 11f; setPadding(4, 0, 4, 4) }; status = label
+        box.addView(label)
         val row = LinearLayout(this)
         button(row, "Play") { selectedMacroId?.let(::startMacro) ?: run { status?.text = "Choose a macro in DroidMacro" } }
         button(row, "Pause") { paused = !paused; status?.text = if (paused) "Paused" else "Running" }
@@ -68,26 +72,27 @@ class OverlayService : Service() {
         button(row, "Targets") { toggleMarkers() }
         box.addView(row)
         val lp = WindowManager.LayoutParams(WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.WRAP_CONTENT, WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY, WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN, PixelFormat.TRANSLUCENT).apply { gravity = Gravity.TOP or Gravity.START; x = prefs.getInt("x",24); y = prefs.getInt("y",120) }
-        label.setOnTouchListener(object : View.OnTouchListener {
+        title.setOnTouchListener(object : View.OnTouchListener {
             var sx = 0f; var sy = 0f; var ox = 0; var oy = 0
             override fun onTouch(v: View, e: MotionEvent): Boolean { when (e.action) { MotionEvent.ACTION_DOWN -> { sx=e.rawX; sy=e.rawY; ox=lp.x; oy=lp.y; return true }; MotionEvent.ACTION_MOVE -> { lp.x=clampX(ox+(e.rawX-sx).toInt()); lp.y=clampY(oy+(e.rawY-sy).toInt()); wm.updateViewLayout(box,lp); savePosition(lp.x,lp.y); return true } }; return true }
         })
         wm.addView(box, lp); panel = box; params = lp
     }
     private fun clampX(x:Int)=x.coerceIn(0,(resources.displayMetrics.widthPixels-dp(340)).coerceAtLeast(0))
-    private fun clampHandleX(x:Int)=x.coerceIn(0,(resources.displayMetrics.widthPixels-dp(56)).coerceAtLeast(0))
+    private fun clampHandleX(x:Int,width:Int)=x.coerceIn(0,(resources.displayMetrics.widthPixels-width).coerceAtLeast(0))
     private fun clampY(y:Int)=y.coerceIn(0,(resources.displayMetrics.heightPixels-dp(100)).coerceAtLeast(0))
     private fun dp(value:Int)=(value*resources.displayMetrics.density).toInt()
     private fun savePosition(x:Int,y:Int) { getSharedPreferences("overlay",Context.MODE_PRIVATE).edit().putInt("x",x).putInt("y",y).apply() }
     private fun hidePanel() { val lp=params ?: return; panel?.visibility=View.GONE; showHandle(lp.x,lp.y) }
     private fun showHandle(x:Int,y:Int) {
         if(handle!=null) return
-        val badge=TextView(this).apply { text="DM"; textSize=12f; setTextColor(-1); gravity=Gravity.CENTER; setPadding(12,8,12,8); setBackgroundColor(0xee5e35b1.toInt()) }
-        val lp=WindowManager.LayoutParams(dp(56),dp(48),WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN,PixelFormat.TRANSLUCENT).apply { gravity=Gravity.TOP or Gravity.START; this.x=clampHandleX(x); this.y=clampY(y) }
+        val badge=TextView(this).apply { text=(selectedMacroName ?: "DM").take(10); textSize=10f; setTextColor(-1); gravity=Gravity.CENTER; setPadding(8,6,8,6); setBackgroundColor(0xee5e35b1.toInt()); isSingleLine=true }
+        val width=dp((badge.text.length*7+20).coerceAtLeast(48))
+        val lp=WindowManager.LayoutParams(width,dp(40),WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY,WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or WindowManager.LayoutParams.FLAG_LAYOUT_IN_SCREEN,PixelFormat.TRANSLUCENT).apply { gravity=Gravity.TOP or Gravity.START; this.x=clampHandleX(x,width); this.y=clampY(y) }
         badge.setOnTouchListener(object:View.OnTouchListener { var sx=0f;var sy=0f;var ox=0;var oy=0
             override fun onTouch(view:View,event:MotionEvent):Boolean { when(event.action) {
                 MotionEvent.ACTION_DOWN->{sx=event.rawX;sy=event.rawY;ox=lp.x;oy=lp.y;return true}
-                MotionEvent.ACTION_MOVE->{lp.x=clampHandleX(ox+(event.rawX-sx).toInt());lp.y=clampY(oy+(event.rawY-sy).toInt());wm.updateViewLayout(view,lp);return true}
+                MotionEvent.ACTION_MOVE->{lp.x=clampHandleX(ox+(event.rawX-sx).toInt(),width);lp.y=clampY(oy+(event.rawY-sy).toInt());wm.updateViewLayout(view,lp);return true}
                 MotionEvent.ACTION_UP->{ if(kotlin.math.abs(event.rawX-sx)<8 && kotlin.math.abs(event.rawY-sy)<8) { runCatching{wm.removeView(view)};handle=null;params?.let { it.x=clampX(lp.x);it.y=clampY(lp.y);panel?.let{v->v.visibility=View.VISIBLE;wm.updateViewLayout(v,it)} };savePosition(lp.x,lp.y) } else { params?.let { it.x=clampX(lp.x);it.y=clampY(lp.y) };savePosition(lp.x,lp.y) };return true }
             };return false }
         })
@@ -101,6 +106,8 @@ class OverlayService : Service() {
         if (runner?.isActive == true) { status?.text = "Already running · use Stop first"; return }
         paused=false; runner = scope.launch {
             val macro = MacroStore(this@OverlayService).macros.first().firstOrNull { it.id == id } ?: return@launch
+            selectedMacroName = macro.name
+            macroTitle?.text = macro.name
             if (macro.steps.isEmpty()) { status?.text = "Add a tap step first"; return@launch }
             stopped = false; var iteration = 0
             try {
