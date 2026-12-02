@@ -268,7 +268,7 @@
     "toffyjapan:8927557124370:47553536983314": {
       "sale_price": "1500",
       "reference_price": "3300",
-      "sent_at": "2026-11-19T11:57:23+09:00",
+      "sent_at": "2026-12-03T02:10:03+09:00",
       "url": "https://toffy.jp/products/tb04-fb?variant=47553536983314"
     },
     "toffyjapan:9036284985618:47879276134674": {
@@ -280,19 +280,19 @@
     "toffyjapan:9036283937042:47879273480466": {
       "sale_price": "1400",
       "reference_price": "3080",
-      "sent_at": "2026-11-19T11:57:23+09:00",
+      "sent_at": "2026-12-03T02:10:03+09:00",
       "url": "https://toffy.jp/products/tb02-mr?variant=47879273480466"
     },
     "toffyjapan:9036284035346:47879273611538": {
       "sale_price": "1250",
       "reference_price": "2750",
-      "sent_at": "2026-11-19T11:57:23+09:00",
+      "sent_at": "2026-12-03T02:10:03+09:00",
       "url": "https://toffy.jp/products/tb02-lb?variant=47879273611538"
     },
     "toffyjapan:10095236448530:51142623953170": {
       "sale_price": "1100",
       "reference_price": "2420",
-      "sent_at": "2026-11-19T11:57:23+09:00",
+      "sent_at": "2026-12-03T02:10:03+09:00",
       "url": "https://toffy.jp/products/hfn4?variant=51142623953170"
     },
     "toffyjapan:9058722578706:47991137501458": {
@@ -1383,9 +1383,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-01",
-    "coverage_key": "0bec0ccdc6fd266edecc3f503821b4840e42a135b91827c7accdab93a571d17e",
-    "completed_at": "2026-12-01T19:21:28+09:00",
-    "digest_hash": "66b0f479e130360e038270619f7b540f5c713eb23090618b229992e3973d8d2e"
+    "date": "2026-12-03",
+    "coverage_key": "a96d5d76dc40c1ba7b11ff0fc8a79fe1a93a612a6a8cead5331c47fa38272f74",
+    "completed_at": "2026-12-03T02:10:03+09:00",
+    "digest_hash": "9e3b6d1fbb6c320bacc5b4974a1859bb757e8a477243288498fa3c24028869db"
   }
 }
