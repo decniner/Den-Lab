@@ -130,7 +130,7 @@
     "ecoflow:7569353343137:52721651384687": {
       "sale_price": "40000",
       "reference_price": "88000",
-      "sent_at": "2026-11-19T11:57:22+09:00",
+      "sent_at": "2026-12-03T02:10:01+09:00",
       "url": "https://jp.ecoflow.com/products/river-2-pro-portable-power-station?variant=52721651384687"
     },
     "ecoflow:14718205198703:52003762471279": {
@@ -250,7 +250,7 @@
     "toffyjapan:8889114067218:47440534405394": {
       "sale_price": "2000",
       "reference_price": "4400",
-      "sent_at": "2026-11-19T11:57:22+09:00",
+      "sent_at": "2026-12-03T02:10:01+09:00",
       "url": "https://toffy.jp/products/tb04-ffs?variant=47440534405394"
     },
     "toffyjapan:10095229665554:51142584533266": {
@@ -262,7 +262,7 @@
     "toffyjapan:10095229698322:51142584566034": {
       "sale_price": "1800",
       "reference_price": "3960",
-      "sent_at": "2026-11-19T11:57:22+09:00",
+      "sent_at": "2026-12-03T02:10:01+09:00",
       "url": "https://toffy.jp/products/hw-ds2?variant=51142584566034"
     },
     "toffyjapan:8927557124370:47553536983314": {
@@ -1362,6 +1362,24 @@
       "reference_price": "139700",
       "sent_at": "2026-12-01T19:21:28+09:00",
       "url": "https://jp.ecoflow.com/products/delta-3-portable-power-station?variant=51641953354095"
+    },
+    "phenixstore-com:9616661086512:49132453331248": {
+      "sale_price": "3045",
+      "reference_price": "8700",
+      "sent_at": "2026-12-03T02:10:01+09:00",
+      "url": "https://phenixstore.com/products/esm24gl14?variant=49132453331248"
+    },
+    "phenixstore-com:9954360426800:50132778746160": {
+      "sale_price": "18400",
+      "reference_price": "46000",
+      "sent_at": "2026-12-03T02:10:01+09:00",
+      "url": "https://phenixstore.com/products/esm25ot33?variant=50132778746160"
+    },
+    "championstore-jp:8129086193803:46324878540939": {
+      "sale_price": "5060",
+      "reference_price": "12650",
+      "sent_at": "2026-12-03T02:10:01+09:00",
+      "url": "https://championstore.jp/products/s11653?variant=46324878540939"
     }
   },
   "last_digest": {
