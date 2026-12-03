@@ -142,7 +142,7 @@
     "ecoflow:14631174177135:51670338208111": {
       "sale_price": "8300",
       "reference_price": "16910",
-      "sent_at": "2026-11-20T11:49:14+09:00",
+      "sent_at": "2026-12-04T06:19:44+09:00",
       "url": "https://jp.ecoflow.com/products/ecoflow-rapid-magnetic-power-bank-5000mah-rapid-65w-gan?variant=51670338208111"
     },
     "ecoflow:15062073803119:53384583217519": {
@@ -580,7 +580,7 @@
     "boardriders-co-jp:10631288979737:52412828287257": {
       "sale_price": "39600",
       "reference_price": "79200",
-      "sent_at": "2026-11-15T10:29:39+09:00",
+      "sent_at": "2026-12-04T06:19:44+09:00",
       "url": "https://boardriders.co.jp/products/g1352504?variant=52412828287257"
     },
     "boardriders-co-jp:10631287144729:52412815606041": {
@@ -976,7 +976,7 @@
     "boardriders-co-jp:10631285145881:52412801679641": {
       "sale_price": "88000",
       "reference_price": "176000",
-      "sent_at": "2026-11-20T11:49:14+09:00",
+      "sent_at": "2026-12-04T06:19:44+09:00",
       "url": "https://boardriders.co.jp/products/g0452500?variant=52412801679641"
     },
     "ecoflow:14684998762863:53522491933039": {
@@ -1380,12 +1380,18 @@
       "reference_price": "12650",
       "sent_at": "2026-12-03T02:10:01+09:00",
       "url": "https://championstore.jp/products/s11653?variant=46324878540939"
+    },
+    "ecoflow:15062073803119:53384583184751": {
+      "sale_price": "145800",
+      "reference_price": "296980",
+      "sent_at": "2026-12-04T06:19:44+09:00",
+      "url": "https://jp.ecoflow.com/products/delta-3-max-white-portable-power-station?variant=53384583184751"
     }
   },
   "last_digest": {
-    "date": "2026-12-03",
-    "coverage_key": "a96d5d76dc40c1ba7b11ff0fc8a79fe1a93a612a6a8cead5331c47fa38272f74",
-    "completed_at": "2026-12-03T02:10:03+09:00",
-    "digest_hash": "9e3b6d1fbb6c320bacc5b4974a1859bb757e8a477243288498fa3c24028869db"
+    "date": "2026-12-04",
+    "coverage_key": "4a0f475dbdaa4f1f72b6e8db45bbe4a57478511865f2676c59ec6fe79acaca9a",
+    "completed_at": "2026-12-04T06:19:44+09:00",
+    "digest_hash": "ab19defa721a230f8393eb3b87efa8cd8dc3290fdb157a97a700a061896ab666"
   }
 }
