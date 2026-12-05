@@ -340,7 +340,7 @@
     "cotopaxijapan:9246627037372:45992675115196": {
       "sale_price": "23100",
       "reference_price": "46200",
-      "sent_at": "2026-11-14T10:58:10+09:00",
+      "sent_at": "2026-12-05T12:16:29+09:00",
       "url": "https://cotopaxi.jp/products/fuego-down-jacket-men-sale26ss?variant=45992675115196"
     },
     "cotopaxijapan:9246627201212:45992677146812": {
@@ -646,7 +646,7 @@
     "boardriders-co-jp:10631288881433:52412827271449": {
       "sale_price": "24750",
       "reference_price": "49500",
-      "sent_at": "2026-11-15T10:29:39+09:00",
+      "sent_at": "2026-12-05T12:16:29+09:00",
       "url": "https://boardriders.co.jp/products/g1352507?variant=52412827271449"
     },
     "boardriders-co-jp:10631286489369:52412810789145": {
@@ -832,7 +832,7 @@
     "boardriders-co-jp:10631288324377:52412823208217": {
       "sale_price": "25300",
       "reference_price": "50600",
-      "sent_at": "2026-11-15T10:29:39+09:00",
+      "sent_at": "2026-12-05T12:16:29+09:00",
       "url": "https://boardriders.co.jp/products/g0652516?variant=52412823208217"
     },
     "boardriders-co-jp:10631289143577:52412830056729": {
@@ -1416,6 +1416,18 @@
       "reference_price": "59400",
       "sent_at": "2026-12-04T19:56:08+09:00",
       "url": "https://boardriders.co.jp/products/h0652502?variant=52412830089497"
+    },
+    "phenixstore-com:9616660758832:49132448940336": {
+      "sale_price": "705",
+      "reference_price": "1500",
+      "sent_at": "2026-12-05T12:16:29+09:00",
+      "url": "https://phenixstore.com/products/esb24so81?variant=49132448940336"
+    },
+    "phenixstore-com:8682371711280:46755567305008": {
+      "sale_price": "658",
+      "reference_price": "1400",
+      "sent_at": "2026-12-05T12:16:29+09:00",
+      "url": "https://phenixstore.com/products/esb23so82?variant=46755567305008"
     }
   },
   "last_digest": {
