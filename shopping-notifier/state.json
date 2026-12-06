@@ -172,7 +172,7 @@
     "phenixstore-com:8342001811760:45140211990832": {
       "sale_price": "7290",
       "reference_price": "27000",
-      "sent_at": "2026-11-28T12:42:25+09:00",
+      "sent_at": "2026-12-06T11:55:30+09:00",
       "url": "https://phenixstore.com/products/esbh22p78?variant=45140211990832"
     },
     "phenixstore-com:8342011937072:45140304003376": {
@@ -208,7 +208,7 @@
     "phenixstore-com:8720368337200:46824032928048": {
       "sale_price": "1332",
       "reference_price": "3600",
-      "sent_at": "2026-11-29T11:48:05+09:00",
+      "sent_at": "2026-12-06T11:55:30+09:00",
       "url": "https://phenixstore.com/products/esw23hw50?variant=46824032928048"
     },
     "phenixstore-com:9578701553968:49016135745840": {
@@ -514,7 +514,7 @@
     "phenixstore-com:8342010429744:45140288831792": {
       "sale_price": "4810",
       "reference_price": "13000",
-      "sent_at": "2026-11-29T11:48:05+09:00",
+      "sent_at": "2026-12-06T11:55:30+09:00",
       "url": "https://phenixstore.com/products/esa88wz55rc?variant=45140288831792"
     },
     "brooksrunning-co-jp:8897616380201:47369879355689": {
@@ -682,7 +682,7 @@
     "boardriders-co-jp:10631288488217:52412824617241": {
       "sale_price": "20900",
       "reference_price": "41800",
-      "sent_at": "2026-11-16T10:32:40+09:00",
+      "sent_at": "2026-12-06T11:55:30+09:00",
       "url": "https://boardriders.co.jp/products/erjtj03472?variant=52412824617241"
     },
     "ecoflow:8095160795297:53470770168175": {
@@ -1434,6 +1434,12 @@
       "reference_price": "42900",
       "sent_at": "2026-12-05T12:16:31+09:00",
       "url": "https://boardriders.co.jp/products/h1352508?variant=52412832481561"
+    },
+    "cotopaxijapan:9246629396668:45992717222076": {
+      "sale_price": "31350",
+      "reference_price": "62700",
+      "sent_at": "2026-12-06T11:55:30+09:00",
+      "url": "https://cotopaxi.jp/products/fuego-max-down-hooded-jacket-mens-sale26ss?variant=45992717222076"
     }
   },
   "last_digest": {
