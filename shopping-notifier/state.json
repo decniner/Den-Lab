@@ -352,7 +352,7 @@
     "merrell-jp:7268630593579:41168550395947": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-11-15T10:29:41+09:00",
+      "sent_at": "2026-12-06T11:55:32+09:00",
       "url": "https://merrell.jp/products/womens_mtl-thermo-rogue-4-mid-gore-tex?variant=41168550395947"
     },
     "cotopaxijapan:9242280624316:45979357053116": {
@@ -694,7 +694,7 @@
     "boardriders-co-jp:10631285047577:52412800925977": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-11-15T10:29:41+09:00",
+      "sent_at": "2026-12-06T11:55:32+09:00",
       "url": "https://boardriders.co.jp/products/erjtp03268?variant=52412800925977"
     },
     "boardriders-co-jp:10631287701785:52412819702041": {
@@ -862,7 +862,7 @@
     "boardriders-co-jp:10631287931161:52412821995801": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-11-18T12:17:16+09:00",
+      "sent_at": "2026-12-06T11:55:32+09:00",
       "url": "https://boardriders.co.jp/products/erjtj03493?variant=52412821995801"
     },
     "shop-orange-info:8599412539591:46105679167687": {
@@ -928,7 +928,7 @@
     "boardriders-co-jp:10631289438489:52412833988889": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-11-18T12:17:16+09:00",
+      "sent_at": "2026-12-06T11:55:32+09:00",
       "url": "https://boardriders.co.jp/products/h1352507?variant=52412833988889"
     },
     "cotopaxijapan:9246627659964:45992682913980": {
@@ -1440,12 +1440,18 @@
       "reference_price": "62700",
       "sent_at": "2026-12-06T11:55:30+09:00",
       "url": "https://cotopaxi.jp/products/fuego-max-down-hooded-jacket-mens-sale26ss?variant=45992717222076"
+    },
+    "boardriders-co-jp:10631287701785:52412820259097": {
+      "sale_price": "19250",
+      "reference_price": "38500",
+      "sent_at": "2026-12-06T11:55:32+09:00",
+      "url": "https://boardriders.co.jp/products/g0452506?variant=52412820259097"
     }
   },
   "last_digest": {
-    "date": "2026-12-05",
-    "coverage_key": "96552bfcb390900dba92779ca30670e19f9c23c07fc1ae55248a982106784c3f",
-    "completed_at": "2026-12-05T12:16:31+09:00",
-    "digest_hash": "9dc210a4fe1250577fdae090852a5c56e34f2b37eff6bb0ba2fb896a22268295"
+    "date": "2026-12-06",
+    "coverage_key": "7475d12d1ffc78bd47f10120b3caee30f53a0fb73dea7ce63e5b5cb107ed12f1",
+    "completed_at": "2026-12-06T11:55:32+09:00",
+    "digest_hash": "4b5021bf8a9e0bdd0342fa07c1bcc40a0203d37b375dbd962a03d5b035dab6ff"
   }
 }
