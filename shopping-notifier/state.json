@@ -440,9 +440,9 @@
       "url": "https://brooksrunning.co.jp/products/bmm0456-gry?variant=47877884346665"
     },
     "saucony-jp:8596869218456:45827081666712": {
-      "sale_price": "11220",
+      "sale_price": "14025",
       "reference_price": "28050",
-      "sent_at": "2026-11-25T13:44:55+09:00",
+      "sent_at": "2026-12-08T16:24:24+09:00",
       "url": "https://saucony.jp/products/progrid-triumph-4-n02?variant=45827081666712"
     },
     "saucony-jp:8596860502168:45827000467608": {
@@ -458,15 +458,15 @@
       "url": "https://saucony.jp/products/hurricane-24?variant=45827008266392"
     },
     "saucony-jp:8596862468248:45827015671960": {
-      "sale_price": "11000",
+      "sale_price": "13750",
       "reference_price": "27500",
-      "sent_at": "2026-11-25T13:44:57+09:00",
+      "sent_at": "2026-12-08T16:24:24+09:00",
       "url": "https://saucony.jp/products/mens-tempus-2?variant=45827015671960"
     },
     "saucony-jp:8596866433176:45827052568728": {
-      "sale_price": "11000",
+      "sale_price": "13750",
       "reference_price": "27500",
-      "sent_at": "2026-11-25T13:44:57+09:00",
+      "sent_at": "2026-12-08T16:24:24+09:00",
       "url": "https://saucony.jp/products/progrid-triumph-4-gorpcore?variant=45827052568728"
     },
     "saucony-jp:8596869415064:45827083108504": {
@@ -1256,9 +1256,9 @@
       "url": "https://saucony.jp/products/keith-haring-x-progrid-triumph-4-n02?variant=47359282512024"
     },
     "saucony-jp:8596860502168:45827000500376": {
-      "sale_price": "11000",
+      "sale_price": "13750",
       "reference_price": "27500",
-      "sent_at": "2026-11-27T12:56:29+09:00",
+      "sent_at": "2026-12-08T16:24:24+09:00",
       "url": "https://saucony.jp/products/womens-tempus-2?variant=45827000500376"
     },
     "saucony-jp:8596861681816:45827010723992": {
@@ -1461,9 +1461,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-07",
-    "coverage_key": "9a6702afc75d663e0e3acef2ae3f77d198975578377e5f465acec1f000b9964b",
-    "completed_at": "2026-12-07T12:00:27+09:00",
-    "digest_hash": "4f207f7b5cf92b9a939940a3fe1b0d7ac241cfd6ecbf8387af0bea00beeb99e4"
+    "date": "2026-12-08",
+    "coverage_key": "05ec2b8e0a63006ff7c3a1fb821a6be72e190f3c3b07862fcb051023c226f96d",
+    "completed_at": "2026-12-08T16:24:24+09:00",
+    "digest_hash": "84d7978b3548a4d0b29060706ed891a7e3bcfae1d9650cbb19b4bbab839ecf2d"
   }
 }
