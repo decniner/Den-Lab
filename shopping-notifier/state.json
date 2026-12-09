@@ -238,13 +238,13 @@
     "toffyjapan:10095236645138:51142624411922": {
       "sale_price": "1230",
       "reference_price": "2728",
-      "sent_at": "2026-12-01T19:21:28+09:00",
+      "sent_at": "2026-12-09T15:20:13+09:00",
       "url": "https://toffy.jp/products/hfn6?variant=51142624411922"
     },
     "toffyjapan:8883468894482:47419932508434": {
       "sale_price": "10000",
       "reference_price": "22000",
-      "sent_at": "2026-12-01T19:21:28+09:00",
+      "sent_at": "2026-12-09T15:20:13+09:00",
       "url": "https://toffy.jp/products/k-gp1?variant=47419932508434"
     },
     "toffyjapan:8889114067218:47440534405394": {
@@ -470,15 +470,15 @@
       "url": "https://saucony.jp/products/progrid-triumph-4-gorpcore?variant=45827052568728"
     },
     "saucony-jp:8596869415064:45827083108504": {
-      "sale_price": "11000",
+      "sale_price": "13750",
       "reference_price": "27500",
-      "sent_at": "2026-11-26T12:54:36+09:00",
+      "sent_at": "2026-12-09T15:20:13+09:00",
       "url": "https://saucony.jp/products/progrid-triumph-4-artsy?variant=45827083108504"
     },
     "saucony-jp:8596870267032:45827087564952": {
-      "sale_price": "11000",
+      "sale_price": "13750",
       "reference_price": "27500",
-      "sent_at": "2026-11-26T12:54:36+09:00",
+      "sent_at": "2026-12-09T15:20:13+09:00",
       "url": "https://saucony.jp/products/progrid-omni-9-metallic?variant=45827087564952"
     },
     "brooksrunning-co-jp:8897620836649:47369901244713": {
@@ -1461,9 +1461,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-08",
-    "coverage_key": "05ec2b8e0a63006ff7c3a1fb821a6be72e190f3c3b07862fcb051023c226f96d",
-    "completed_at": "2026-12-08T16:24:24+09:00",
-    "digest_hash": "84d7978b3548a4d0b29060706ed891a7e3bcfae1d9650cbb19b4bbab839ecf2d"
+    "date": "2026-12-09",
+    "coverage_key": "8ff5e7158a6f83f4b15aae8979e55c5cef075483f75c24b15d10c5153344fec9",
+    "completed_at": "2026-12-09T15:20:13+09:00",
+    "digest_hash": "f5732b5d7856d26a78ba72d4ace122d9ab8c4328592e10df7aad80598e599da3"
   }
 }
