@@ -130,7 +130,7 @@
     "ecoflow:7569353343137:52721651384687": {
       "sale_price": "40000",
       "reference_price": "88000",
-      "sent_at": "2026-12-03T02:10:01+09:00",
+      "sent_at": "2026-12-10T19:07:22+09:00",
       "url": "https://jp.ecoflow.com/products/river-2-pro-portable-power-station?variant=52721651384687"
     },
     "ecoflow:14718205198703:52003762471279": {
@@ -250,13 +250,13 @@
     "toffyjapan:8889114067218:47440534405394": {
       "sale_price": "2000",
       "reference_price": "4400",
-      "sent_at": "2026-12-03T02:10:01+09:00",
+      "sent_at": "2026-12-10T19:07:22+09:00",
       "url": "https://toffy.jp/products/tb04-ffs?variant=47440534405394"
     },
     "toffyjapan:10095229665554:51142584533266": {
       "sale_price": "1800",
       "reference_price": "3960",
-      "sent_at": "2026-11-19T11:57:22+09:00",
+      "sent_at": "2026-12-10T19:07:22+09:00",
       "url": "https://toffy.jp/products/hw-ds4?variant=51142584533266"
     },
     "toffyjapan:10095229698322:51142584566034": {
@@ -796,7 +796,7 @@
     "phenixstore-com:9954444214576:50132888125744": {
       "sale_price": "9600",
       "reference_price": "24000",
-      "sent_at": "2026-11-10T12:57:15+09:00",
+      "sent_at": "2026-12-10T19:07:22+09:00",
       "url": "https://phenixstore.com/products/esg252p93?variant=50132888125744"
     },
     "boardriders-co-jp:10631287144729:52412815704345": {
@@ -1378,7 +1378,7 @@
     "championstore-jp:8129086193803:46324878540939": {
       "sale_price": "5060",
       "reference_price": "12650",
-      "sent_at": "2026-12-03T02:10:01+09:00",
+      "sent_at": "2026-12-10T19:07:22+09:00",
       "url": "https://championstore.jp/products/s11653?variant=46324878540939"
     },
     "ecoflow:15062073803119:53384583184751": {
@@ -1458,6 +1458,12 @@
       "reference_price": "30800",
       "sent_at": "2026-12-08T16:24:22+09:00",
       "url": "https://cotopaxi.jp/products/bacano-fleece-jacket-mens-sale26ss?variant=45992704803004"
+    },
+    "phenixstore-com:8682372497712:46755573858608": {
+      "sale_price": "560",
+      "reference_price": "1400",
+      "sent_at": "2026-12-10T19:07:22+09:00",
+      "url": "https://phenixstore.com/products/esg23so90?variant=46755573858608"
     }
   },
   "last_digest": {
