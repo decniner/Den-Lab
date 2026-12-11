@@ -142,7 +142,7 @@
     "ecoflow:14631174177135:51670338208111": {
       "sale_price": "8300",
       "reference_price": "16910",
-      "sent_at": "2026-12-04T06:19:44+09:00",
+      "sent_at": "2026-12-11T20:18:59+09:00",
       "url": "https://jp.ecoflow.com/products/ecoflow-rapid-magnetic-power-bank-5000mah-rapid-65w-gan?variant=51670338208111"
     },
     "ecoflow:15062073803119:53384583217519": {
@@ -310,19 +310,19 @@
     "toffyjapan:9283242950930:48726627746066": {
       "sale_price": "600",
       "reference_price": "1320",
-      "sent_at": "2026-12-04T06:19:42+09:00",
+      "sent_at": "2026-12-11T20:18:59+09:00",
       "url": "https://toffy.jp/products/rx42-icl?variant=48726627746066"
     },
     "toffyjapan:9119202410770:48182674456850": {
       "sale_price": "1000",
       "reference_price": "2178",
-      "sent_at": "2026-12-04T06:19:42+09:00",
+      "sent_at": "2026-12-11T20:18:59+09:00",
       "url": "https://toffy.jp/products/tl-hw-uvb?variant=48182674456850"
     },
     "toffyjapan:8880113025298:47405993263378": {
       "sale_price": "12880",
       "reference_price": "27500",
-      "sent_at": "2026-12-04T06:19:42+09:00",
+      "sent_at": "2026-12-11T20:18:59+09:00",
       "url": "https://toffy.jp/products/rx39-sb?variant=47405993263378"
     },
     "cotopaxijapan:9242292977852:45979372814524": {
@@ -1467,9 +1467,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-10",
-    "coverage_key": "a90304b65776ecbb6ef3905807d84dcff91bcdd54be9de31a1c9c2eac99703ae",
-    "completed_at": "2026-12-10T19:07:24+09:00",
-    "digest_hash": "bf38be960eb09c91c33c554be0f0f586ae497b10a476e76d2c15ec873614557e"
+    "date": "2026-12-11",
+    "coverage_key": "a2c4a0deb612f65fd3cdbb760c1287cd57c583da7daed956a447cb21da113008",
+    "completed_at": "2026-12-11T20:18:59+09:00",
+    "digest_hash": "e9307ea005f6bb30051de3159702e6f230fab06c483521a78830fa7f07934c51"
   }
 }
