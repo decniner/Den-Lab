@@ -346,7 +346,7 @@
     "cotopaxijapan:9246627201212:45992677146812": {
       "sale_price": "23100",
       "reference_price": "46200",
-      "sent_at": "2026-12-05T12:16:31+09:00",
+      "sent_at": "2026-12-13T18:25:05+09:00",
       "url": "https://cotopaxi.jp/products/fuego-down-jacket-womens-sale26ss?variant=45992677146812"
     },
     "merrell-jp:7268630593579:41168550395947": {
@@ -652,7 +652,7 @@
     "boardriders-co-jp:10631286489369:52412810789145": {
       "sale_price": "22000",
       "reference_price": "44000",
-      "sent_at": "2026-12-05T12:16:31+09:00",
+      "sent_at": "2026-12-13T18:25:05+09:00",
       "url": "https://boardriders.co.jp/products/erjtj03466?variant=52412810789145"
     },
     "boardriders-co-jp:10631285276953:52412802695449": {
@@ -676,7 +676,7 @@
     "boardriders-co-jp:10631286587673:52412811247897": {
       "sale_price": "20900",
       "reference_price": "41800",
-      "sent_at": "2026-12-05T12:16:31+09:00",
+      "sent_at": "2026-12-13T18:25:05+09:00",
       "url": "https://boardriders.co.jp/products/erjtj03470?variant=52412811247897"
     },
     "boardriders-co-jp:10631288488217:52412824617241": {
@@ -844,7 +844,7 @@
     "boardriders-co-jp:10631285276953:52412802859289": {
       "sale_price": "21450",
       "reference_price": "42900",
-      "sent_at": "2026-12-05T12:16:31+09:00",
+      "sent_at": "2026-12-13T18:25:05+09:00",
       "url": "https://boardriders.co.jp/products/g0652511?variant=52412802859289"
     },
     "boardriders-co-jp:10631289110809:52412829729049": {
@@ -1432,7 +1432,7 @@
     "boardriders-co-jp:10631289307417:52412832481561": {
       "sale_price": "21450",
       "reference_price": "42900",
-      "sent_at": "2026-12-05T12:16:31+09:00",
+      "sent_at": "2026-12-13T18:25:05+09:00",
       "url": "https://boardriders.co.jp/products/h1352508?variant=52412832481561"
     },
     "cotopaxijapan:9246629396668:45992717222076": {
@@ -1473,9 +1473,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-12",
-    "coverage_key": "0ea1bbb70a3b3cf031013a4ec1779e33d404741e9cec9a03fad64398ff6db286",
-    "completed_at": "2026-12-12T20:38:53+09:00",
-    "digest_hash": "c1f5e963a0f97ab5048304867f27c9e1e7a100b5e590ce8a4bb3fdab572dfe77"
+    "date": "2026-12-13",
+    "coverage_key": "9a213db07f63372b84f9d3422d8f269e20a46612600dfa1dcecba281d2e01823",
+    "completed_at": "2026-12-13T18:25:05+09:00",
+    "digest_hash": "5dd0429c1f04647073e62aca1620545aa4c4d50d621b4b784296ec3f11aae562"
   }
 }
