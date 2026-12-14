@@ -352,19 +352,19 @@
     "merrell-jp:7268630593579:41168550395947": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-12-06T11:55:32+09:00",
+      "sent_at": "2026-12-14T18:49:18+09:00",
       "url": "https://merrell.jp/products/womens_mtl-thermo-rogue-4-mid-gore-tex?variant=41168550395947"
     },
     "cotopaxijapan:9242280624316:45979357053116": {
       "sale_price": "18150",
       "reference_price": "36300",
-      "sent_at": "2026-12-07T12:00:25+09:00",
+      "sent_at": "2026-12-14T18:49:18+09:00",
       "url": "https://cotopaxi.jp/products/cielo-rain-jacket-womens-sale26ss?variant=45979357053116"
     },
     "cotopaxijapan:9507322527932:47301256052924": {
       "sale_price": "18150",
       "reference_price": "36300",
-      "sent_at": "2026-12-07T12:00:25+09:00",
+      "sent_at": "2026-12-14T18:49:18+09:00",
       "url": "https://cotopaxi.jp/products/cielo-rain-jacket-mens-sale26fw?variant=47301256052924"
     },
     "cotopaxijapan:9246627070140:45992675246268": {
@@ -730,7 +730,7 @@
     "boardriders-co-jp:10631289635097:52412836282649": {
       "sale_price": "16500",
       "reference_price": "33000",
-      "sent_at": "2026-12-07T12:00:25+09:00",
+      "sent_at": "2026-12-14T18:49:18+09:00",
       "url": "https://boardriders.co.jp/products/n0452500?variant=52412836282649"
     },
     "boardriders-co-jp:9779335069977:49986664071449": {
@@ -1473,9 +1473,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-13",
-    "coverage_key": "9a213db07f63372b84f9d3422d8f269e20a46612600dfa1dcecba281d2e01823",
-    "completed_at": "2026-12-13T18:25:05+09:00",
-    "digest_hash": "5dd0429c1f04647073e62aca1620545aa4c4d50d621b4b784296ec3f11aae562"
+    "date": "2026-12-14",
+    "coverage_key": "98b9319511f109437a7e002f18815b9c7a50b400aba67862017757d2912c8d20",
+    "completed_at": "2026-12-14T18:49:18+09:00",
+    "digest_hash": "3c757a36fbeb5f30f4622918e60aff9c0137960e1d02d5ccc05e92e061e39005"
   }
 }
