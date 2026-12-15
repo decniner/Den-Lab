@@ -394,7 +394,7 @@
     "cotopaxijapan:9246629068988:45992711749820": {
       "sale_price": "15950",
       "reference_price": "31900",
-      "sent_at": "2026-12-07T12:00:27+09:00",
+      "sent_at": "2026-12-16T00:55:05+09:00",
       "url": "https://cotopaxi.jp/products/trico-hybrid-hooded-jacket-mens-sale26ss?variant=45992711749820"
     },
     "cotopaxijapan:9246628675772:45992704770236": {
@@ -406,13 +406,13 @@
     "cotopaxijapan:9246628905148:45992708276412": {
       "sale_price": "15400",
       "reference_price": "30800",
-      "sent_at": "2026-12-08T16:24:22+09:00",
+      "sent_at": "2026-12-16T00:55:05+09:00",
       "url": "https://cotopaxi.jp/products/bacano-fleece-jacket-womens-sale26ss?variant=45992708276412"
     },
     "saucony-jp:8596862697624:45827018424472": {
       "sale_price": "15400",
       "reference_price": "30800",
-      "sent_at": "2026-12-08T16:24:22+09:00",
+      "sent_at": "2026-12-16T00:55:05+09:00",
       "url": "https://saucony.jp/products/mens-endorphin-trainer?variant=45827018424472"
     },
     "saucony-jp:8596880752792:45827129344152": {
@@ -1456,7 +1456,7 @@
     "cotopaxijapan:9246628675772:45992704803004": {
       "sale_price": "15400",
       "reference_price": "30800",
-      "sent_at": "2026-12-08T16:24:22+09:00",
+      "sent_at": "2026-12-16T00:55:05+09:00",
       "url": "https://cotopaxi.jp/products/bacano-fleece-jacket-mens-sale26ss?variant=45992704803004"
     },
     "phenixstore-com:8682372497712:46755573858608": {
@@ -1479,9 +1479,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-14",
-    "coverage_key": "98b9319511f109437a7e002f18815b9c7a50b400aba67862017757d2912c8d20",
-    "completed_at": "2026-12-14T18:49:18+09:00",
-    "digest_hash": "3c757a36fbeb5f30f4622918e60aff9c0137960e1d02d5ccc05e92e061e39005"
+    "date": "2026-12-16",
+    "coverage_key": "0a613de4586af58e8cad17604f67afbf56206279b2de1333afdeb018530141b6",
+    "completed_at": "2026-12-16T00:55:05+09:00",
+    "digest_hash": "a2e7451d193f0d399fb5d9afd1446c3fe5de2058f388dd5ed8359754e0285f49"
   }
 }
