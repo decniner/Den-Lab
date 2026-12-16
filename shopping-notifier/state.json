@@ -238,13 +238,13 @@
     "toffyjapan:10095236645138:51142624411922": {
       "sale_price": "1230",
       "reference_price": "2728",
-      "sent_at": "2026-12-09T15:20:13+09:00",
+      "sent_at": "2026-12-16T18:43:29+09:00",
       "url": "https://toffy.jp/products/hfn6?variant=51142624411922"
     },
     "toffyjapan:8883468894482:47419932508434": {
       "sale_price": "10000",
       "reference_price": "22000",
-      "sent_at": "2026-12-09T15:20:13+09:00",
+      "sent_at": "2026-12-16T18:43:29+09:00",
       "url": "https://toffy.jp/products/k-gp1?variant=47419932508434"
     },
     "toffyjapan:8889114067218:47440534405394": {
@@ -418,7 +418,7 @@
     "saucony-jp:8596880752792:45827129344152": {
       "sale_price": "15400",
       "reference_price": "30800",
-      "sent_at": "2026-12-08T16:24:22+09:00",
+      "sent_at": "2026-12-16T18:43:29+09:00",
       "url": "https://saucony.jp/products/womens-endorphin-trainer?variant=45827129344152"
     },
     "brooksrunning-co-jp:8467328172329:45789177250089": {
@@ -772,7 +772,7 @@
     "ecoflow:8095101517985:51971819471215": {
       "sale_price": "79800",
       "reference_price": "182600",
-      "sent_at": "2026-12-08T16:24:22+09:00",
+      "sent_at": "2026-12-16T18:43:29+09:00",
       "url": "https://jp.ecoflow.com/products/delta-3-portable-power-station?variant=51971819471215"
     },
     "boardriders-co-jp:10631288652057:52412825141529": {
@@ -1480,8 +1480,8 @@
   },
   "last_digest": {
     "date": "2026-12-16",
-    "coverage_key": "0a613de4586af58e8cad17604f67afbf56206279b2de1333afdeb018530141b6",
-    "completed_at": "2026-12-16T00:55:05+09:00",
-    "digest_hash": "a2e7451d193f0d399fb5d9afd1446c3fe5de2058f388dd5ed8359754e0285f49"
+    "coverage_key": "416fcbfcf7e8cbe4598dcce53b25ba715858cd043fda0f74cca5284b3f4bc62a",
+    "completed_at": "2026-12-16T18:43:29+09:00",
+    "digest_hash": "24bd1a9a4e4627442cb3c301c2cc36b0a95e06aabcb1c823a78880bc354deee1"
   }
 }
