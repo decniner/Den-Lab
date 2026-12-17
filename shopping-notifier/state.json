@@ -478,7 +478,7 @@
     "saucony-jp:8596870267032:45827087564952": {
       "sale_price": "13750",
       "reference_price": "27500",
-      "sent_at": "2026-12-09T15:20:13+09:00",
+      "sent_at": "2026-12-17T11:01:51+09:00",
       "url": "https://saucony.jp/products/progrid-omni-9-metallic?variant=45827087564952"
     },
     "brooksrunning-co-jp:8897620836649:47369901244713": {
@@ -494,9 +494,9 @@
       "url": "https://brooksrunning.co.jp/products/brw4232-w-cr?variant=49571475783977"
     },
     "saucony-jp:8596859945112:45826996469912": {
-      "sale_price": "10560",
+      "sale_price": "13200",
       "reference_price": "26400",
-      "sent_at": "2026-11-26T12:54:38+09:00",
+      "sent_at": "2026-12-17T11:01:51+09:00",
       "url": "https://saucony.jp/products/womens-endorphin-speed-4?variant=45826996469912"
     },
     "saucony-jp:8596861681816:45827010658456": {
@@ -508,7 +508,7 @@
     "saucony-jp:8825844301976:47078453510296": {
       "sale_price": "12925",
       "reference_price": "25850",
-      "sent_at": "2026-10-07T10:10:22+09:00",
+      "sent_at": "2026-12-17T11:01:51+09:00",
       "url": "https://saucony.jp/products/progrid-omni-9-n02?variant=47078453510296"
     },
     "phenixstore-com:8342010429744:45140288831792": {
@@ -1476,12 +1476,18 @@
       "reference_price": "44000",
       "sent_at": "2026-12-16T00:55:04+09:00",
       "url": "https://phenixstore.com/products/esm25ob33?variant=50132779368752"
+    },
+    "saucony-jp:8596861681816:45827010691224": {
+      "sale_price": "13200",
+      "reference_price": "26400",
+      "sent_at": "2026-12-17T11:01:51+09:00",
+      "url": "https://saucony.jp/products/mens-endorphin-speed-4?variant=45827010691224"
     }
   },
   "last_digest": {
-    "date": "2026-12-16",
-    "coverage_key": "416fcbfcf7e8cbe4598dcce53b25ba715858cd043fda0f74cca5284b3f4bc62a",
-    "completed_at": "2026-12-16T18:43:29+09:00",
-    "digest_hash": "24bd1a9a4e4627442cb3c301c2cc36b0a95e06aabcb1c823a78880bc354deee1"
+    "date": "2026-12-17",
+    "coverage_key": "eb8d17cfc559185e3d6fbfd7a6d566975cf6d1d87fefbaf2be1a678f8407d8d5",
+    "completed_at": "2026-12-17T11:01:51+09:00",
+    "digest_hash": "121b79de4a9a60b9b754d1f7905112f9ad7ee691078e6598f5a358366972be67"
   }
 }
