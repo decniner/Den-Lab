@@ -286,7 +286,7 @@
     "toffyjapan:9036284035346:47879273611538": {
       "sale_price": "1250",
       "reference_price": "2750",
-      "sent_at": "2026-12-10T19:07:24+09:00",
+      "sent_at": "2026-12-18T10:08:08+09:00",
       "url": "https://toffy.jp/products/tb02-lb?variant=47879273611538"
     },
     "toffyjapan:10095236448530:51142623953170": {
@@ -1482,12 +1482,30 @@
       "reference_price": "26400",
       "sent_at": "2026-12-17T11:01:51+09:00",
       "url": "https://saucony.jp/products/mens-endorphin-speed-4?variant=45827010691224"
+    },
+    "cotopaxijapan:9246627037372:45992675180732": {
+      "sale_price": "23100",
+      "reference_price": "46200",
+      "sent_at": "2026-12-18T10:08:08+09:00",
+      "url": "https://cotopaxi.jp/products/fuego-down-jacket-men-sale26ss?variant=45992675180732"
+    },
+    "boardriders-co-jp:9779335135513:49986664235289": {
+      "sale_price": "12485",
+      "reference_price": "24970",
+      "sent_at": "2026-12-18T10:08:08+09:00",
+      "url": "https://boardriders.co.jp/products/kwt251702?variant=49986664235289"
+    },
+    "boardriders-co-jp:9779346538777:49986731049241": {
+      "sale_price": "12485",
+      "reference_price": "24970",
+      "sent_at": "2026-12-18T10:08:08+09:00",
+      "url": "https://boardriders.co.jp/products/twt251702?variant=49986731049241"
     }
   },
   "last_digest": {
-    "date": "2026-12-17",
-    "coverage_key": "eb8d17cfc559185e3d6fbfd7a6d566975cf6d1d87fefbaf2be1a678f8407d8d5",
-    "completed_at": "2026-12-17T11:01:51+09:00",
-    "digest_hash": "121b79de4a9a60b9b754d1f7905112f9ad7ee691078e6598f5a358366972be67"
+    "date": "2026-12-18",
+    "coverage_key": "f88c4c8614953c61dd09eb1f8ddf6788750d6182bb0df3dc01632d829fc6a101",
+    "completed_at": "2026-12-18T10:08:08+09:00",
+    "digest_hash": "75ae981699872cc4f36d00d722f01550266ecd770acd21bdcc14cc732c296e8d"
   }
 }
