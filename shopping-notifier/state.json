@@ -292,31 +292,31 @@
     "toffyjapan:10095236448530:51142623953170": {
       "sale_price": "1100",
       "reference_price": "2420",
-      "sent_at": "2026-12-11T20:18:57+09:00",
+      "sent_at": "2026-12-19T10:01:35+09:00",
       "url": "https://toffy.jp/products/hfn4?variant=51142623953170"
     },
     "toffyjapan:9058722578706:47991137501458": {
       "sale_price": "1100",
       "reference_price": "2420",
-      "sent_at": "2026-12-11T20:18:57+09:00",
+      "sent_at": "2026-12-19T10:01:35+09:00",
       "url": "https://toffy.jp/products/k-dk1?variant=47991137501458"
     },
     "toffyjapan:9036285083922:47879276429586": {
       "sale_price": "750",
       "reference_price": "1650",
-      "sent_at": "2026-12-11T20:18:57+09:00",
+      "sent_at": "2026-12-19T10:01:35+09:00",
       "url": "https://toffy.jp/products/rx37-bd?variant=47879276429586"
     },
     "toffyjapan:9283242950930:48726627746066": {
       "sale_price": "600",
       "reference_price": "1320",
-      "sent_at": "2026-12-11T20:18:59+09:00",
+      "sent_at": "2026-12-19T10:01:35+09:00",
       "url": "https://toffy.jp/products/rx42-icl?variant=48726627746066"
     },
     "toffyjapan:9119202410770:48182674456850": {
       "sale_price": "1000",
       "reference_price": "2178",
-      "sent_at": "2026-12-11T20:18:59+09:00",
+      "sent_at": "2026-12-19T10:01:35+09:00",
       "url": "https://toffy.jp/products/tl-hw-uvb?variant=48182674456850"
     },
     "toffyjapan:8880113025298:47405993263378": {
@@ -1503,9 +1503,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-18",
-    "coverage_key": "f88c4c8614953c61dd09eb1f8ddf6788750d6182bb0df3dc01632d829fc6a101",
-    "completed_at": "2026-12-18T10:08:08+09:00",
-    "digest_hash": "75ae981699872cc4f36d00d722f01550266ecd770acd21bdcc14cc732c296e8d"
+    "date": "2026-12-19",
+    "coverage_key": "b0e18a8f1c84bb6fda14ee56ca6aa75b6831841399171a0e94fb314cc25511fa",
+    "completed_at": "2026-12-19T10:01:35+09:00",
+    "digest_hash": "75a043c91d4e31e647205af8ebbca5e9eb9255b2131308e8785ed96ac05e915f"
   }
 }
