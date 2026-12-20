@@ -580,7 +580,7 @@
     "boardriders-co-jp:10631288979737:52412828287257": {
       "sale_price": "39600",
       "reference_price": "79200",
-      "sent_at": "2026-12-12T20:38:51+09:00",
+      "sent_at": "2026-12-20T09:19:23+09:00",
       "url": "https://boardriders.co.jp/products/g1352504?variant=52412828287257"
     },
     "boardriders-co-jp:10631287144729:52412815606041": {
@@ -826,7 +826,7 @@
     "boardriders-co-jp:10631287374105:52412817342745": {
       "sale_price": "29700",
       "reference_price": "59400",
-      "sent_at": "2026-12-12T20:38:53+09:00",
+      "sent_at": "2026-12-20T09:19:23+09:00",
       "url": "https://boardriders.co.jp/products/g0652509?variant=52412817342745"
     },
     "boardriders-co-jp:10631288324377:52412823208217": {
@@ -1408,7 +1408,7 @@
     "boardriders-co-jp:10631289241881:52412831334681": {
       "sale_price": "32450",
       "reference_price": "64900",
-      "sent_at": "2026-12-12T20:38:51+09:00",
+      "sent_at": "2026-12-20T09:19:23+09:00",
       "url": "https://boardriders.co.jp/products/h0452506?variant=52412831334681"
     },
     "boardriders-co-jp:10631289143577:52412830089497": {
@@ -1468,7 +1468,7 @@
     "cotopaxijapan:9246629396668:45992717287612": {
       "sale_price": "31350",
       "reference_price": "62700",
-      "sent_at": "2026-12-12T20:38:51+09:00",
+      "sent_at": "2026-12-20T09:19:23+09:00",
       "url": "https://cotopaxi.jp/products/fuego-max-down-hooded-jacket-mens-sale26ss?variant=45992717287612"
     },
     "phenixstore-com:9954360590640:50132779368752": {
@@ -1515,9 +1515,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-19",
-    "coverage_key": "b0e18a8f1c84bb6fda14ee56ca6aa75b6831841399171a0e94fb314cc25511fa",
-    "completed_at": "2026-12-19T10:01:35+09:00",
-    "digest_hash": "75a043c91d4e31e647205af8ebbca5e9eb9255b2131308e8785ed96ac05e915f"
+    "date": "2026-12-20",
+    "coverage_key": "7c9b7ef659c56ad8d0086298060a810b4ecaf2ae3fc5aa0933d4ded706335cd6",
+    "completed_at": "2026-12-20T09:19:23+09:00",
+    "digest_hash": "686f1575f2b081850a69f5f03c2b8ec2c52ed44f3d6ae1b2468c78a8f837e962"
   }
 }
