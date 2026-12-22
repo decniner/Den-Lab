@@ -352,7 +352,7 @@
     "merrell-jp:7268630593579:41168550395947": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-12-14T18:49:18+09:00",
+      "sent_at": "2026-12-22T12:00:44+09:00",
       "url": "https://merrell.jp/products/womens_mtl-thermo-rogue-4-mid-gore-tex?variant=41168550395947"
     },
     "cotopaxijapan:9242280624316:45979357053116": {
@@ -862,7 +862,7 @@
     "boardriders-co-jp:10631287931161:52412821995801": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-12-14T18:49:16+09:00",
+      "sent_at": "2026-12-22T12:00:44+09:00",
       "url": "https://boardriders.co.jp/products/erjtj03493?variant=52412821995801"
     },
     "shop-orange-info:8599412539591:46105679167687": {
@@ -928,7 +928,7 @@
     "boardriders-co-jp:10631289438489:52412833988889": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-12-14T18:49:16+09:00",
+      "sent_at": "2026-12-22T12:00:44+09:00",
       "url": "https://boardriders.co.jp/products/h1352507?variant=52412833988889"
     },
     "cotopaxijapan:9246627659964:45992682913980": {
@@ -1444,7 +1444,7 @@
     "boardriders-co-jp:10631287701785:52412820259097": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-12-14T18:49:16+09:00",
+      "sent_at": "2026-12-22T12:00:44+09:00",
       "url": "https://boardriders.co.jp/products/g0452506?variant=52412820259097"
     },
     "shop-orange-info:8599412539591:46796118917319": {
@@ -1521,9 +1521,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-21",
-    "coverage_key": "509f3e37b70d6b35d7c4856303aa45fdbfe14dd4be972d08d8aea59fea44bb16",
-    "completed_at": "2026-12-21T09:54:25+09:00",
-    "digest_hash": "00e50ce08dd34e243fb1b800c9a0488b0b66d807e9fb7528d1e4a36b2d34bc7f"
+    "date": "2026-12-22",
+    "coverage_key": "df5ed1a353c038fdff54b0ba11c8cd7bdd801848e334e2ac552ce90966b1e5b1",
+    "completed_at": "2026-12-22T12:00:44+09:00",
+    "digest_hash": "88e2f5568b7c194695065fc8c1bfd834ae7eb7c208d3433bec99f494565a163d"
   }
 }
