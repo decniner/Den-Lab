@@ -124,7 +124,7 @@
     "ecoflow:14684998762863:51809553744239": {
       "sale_price": "79990",
       "reference_price": "196020",
-      "sent_at": "2026-11-20T11:49:13+09:00",
+      "sent_at": "2026-12-22T12:00:42+09:00",
       "url": "https://jp.ecoflow.com/products/delta-3-1500-portable-power-station?variant=51809553744239"
     },
     "ecoflow:7569353343137:52721651384687": {
@@ -676,13 +676,13 @@
     "boardriders-co-jp:10631286587673:52412811247897": {
       "sale_price": "20900",
       "reference_price": "41800",
-      "sent_at": "2026-12-13T18:25:05+09:00",
+      "sent_at": "2026-12-22T12:00:42+09:00",
       "url": "https://boardriders.co.jp/products/erjtj03470?variant=52412811247897"
     },
     "boardriders-co-jp:10631288488217:52412824617241": {
       "sale_price": "20900",
       "reference_price": "41800",
-      "sent_at": "2026-12-14T18:49:16+09:00",
+      "sent_at": "2026-12-22T12:00:42+09:00",
       "url": "https://boardriders.co.jp/products/erjtj03472?variant=52412824617241"
     },
     "ecoflow:8095160795297:53470770168175": {
@@ -694,7 +694,7 @@
     "boardriders-co-jp:10631285047577:52412800925977": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-12-14T18:49:16+09:00",
+      "sent_at": "2026-12-22T12:00:42+09:00",
       "url": "https://boardriders.co.jp/products/erjtp03268?variant=52412800925977"
     },
     "boardriders-co-jp:10631287701785:52412819702041": {
@@ -1432,7 +1432,7 @@
     "boardriders-co-jp:10631289307417:52412832481561": {
       "sale_price": "21450",
       "reference_price": "42900",
-      "sent_at": "2026-12-13T18:25:05+09:00",
+      "sent_at": "2026-12-22T12:00:42+09:00",
       "url": "https://boardriders.co.jp/products/h1352508?variant=52412832481561"
     },
     "cotopaxijapan:9246629396668:45992717222076": {
@@ -1512,6 +1512,12 @@
       "reference_price": "1400",
       "sent_at": "2026-12-20T09:19:22+09:00",
       "url": "https://phenixstore.com/products/esb23so82?variant=46755567272240"
+    },
+    "toffyjapan:10095232319762:51142601179410": {
+      "sale_price": "1400",
+      "reference_price": "3960",
+      "sent_at": "2026-12-22T12:00:42+09:00",
+      "url": "https://toffy.jp/products/hw-ds3?variant=51142601179410"
     }
   },
   "last_digest": {
