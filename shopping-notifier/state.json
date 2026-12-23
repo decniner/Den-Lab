@@ -388,13 +388,13 @@
     "cotopaxijapan:9246627758268:45992685994172": {
       "sale_price": "15950",
       "reference_price": "31900",
-      "sent_at": "2026-12-16T00:55:04+09:00",
+      "sent_at": "2026-12-23T10:55:28+09:00",
       "url": "https://cotopaxi.jp/products/trico-hybrid-hooded-jacket-womens-sale26ss?variant=45992685994172"
     },
     "cotopaxijapan:9246629068988:45992711749820": {
       "sale_price": "15950",
       "reference_price": "31900",
-      "sent_at": "2026-12-16T00:55:05+09:00",
+      "sent_at": "2026-12-23T10:55:28+09:00",
       "url": "https://cotopaxi.jp/products/trico-hybrid-hooded-jacket-mens-sale26ss?variant=45992711749820"
     },
     "cotopaxijapan:9246628675772:45992704770236": {
@@ -736,13 +736,13 @@
     "boardriders-co-jp:9779335069977:49986664071449": {
       "sale_price": "16445",
       "reference_price": "32890",
-      "sent_at": "2026-12-16T00:55:04+09:00",
+      "sent_at": "2026-12-23T10:55:28+09:00",
       "url": "https://boardriders.co.jp/products/kwt251701?variant=49986664071449"
     },
     "boardriders-co-jp:9779346080025:49986729214233": {
       "sale_price": "16445",
       "reference_price": "32890",
-      "sent_at": "2026-12-16T00:55:04+09:00",
+      "sent_at": "2026-12-23T10:55:28+09:00",
       "url": "https://boardriders.co.jp/products/twt251701?variant=49986729214233"
     },
     "boardriders-co-jp:10631291109657:52412845130009": {
@@ -1527,9 +1527,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-22",
-    "coverage_key": "df5ed1a353c038fdff54b0ba11c8cd7bdd801848e334e2ac552ce90966b1e5b1",
-    "completed_at": "2026-12-22T12:00:44+09:00",
-    "digest_hash": "88e2f5568b7c194695065fc8c1bfd834ae7eb7c208d3433bec99f494565a163d"
+    "date": "2026-12-23",
+    "coverage_key": "2cf822710da81e1f9e73789ad2ae308fcedd8d77a059655ab34c4dc04bb6e8f0",
+    "completed_at": "2026-12-23T10:55:28+09:00",
+    "digest_hash": "9aebd730576362e49a798d3c72f40a1d1ab79c40163f713f0d8f081a36738099"
   }
 }
