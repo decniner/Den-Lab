@@ -358,19 +358,19 @@
     "cotopaxijapan:9242280624316:45979357053116": {
       "sale_price": "18150",
       "reference_price": "36300",
-      "sent_at": "2026-12-14T18:49:18+09:00",
+      "sent_at": "2026-12-23T10:55:25+09:00",
       "url": "https://cotopaxi.jp/products/cielo-rain-jacket-womens-sale26ss?variant=45979357053116"
     },
     "cotopaxijapan:9507322527932:47301256052924": {
       "sale_price": "18150",
       "reference_price": "36300",
-      "sent_at": "2026-12-14T18:49:18+09:00",
+      "sent_at": "2026-12-23T10:55:25+09:00",
       "url": "https://cotopaxi.jp/products/cielo-rain-jacket-mens-sale26fw?variant=47301256052924"
     },
     "cotopaxijapan:9246627070140:45992675246268": {
       "sale_price": "16500",
       "reference_price": "33000",
-      "sent_at": "2026-12-16T00:55:04+09:00",
+      "sent_at": "2026-12-23T10:55:25+09:00",
       "url": "https://cotopaxi.jp/products/fuego-down-vest-mens-sale26ss?variant=45992675246268"
     },
     "cotopaxijapan:9246627659964:45992682881212": {
@@ -718,7 +718,7 @@
     "boardriders-co-jp:10631284392217:52412796240153": {
       "sale_price": "16500",
       "reference_price": "33000",
-      "sent_at": "2026-11-02T10:11:09+09:00",
+      "sent_at": "2026-12-23T10:55:25+09:00",
       "url": "https://boardriders.co.jp/products/adytj03077?variant=52412796240153"
     },
     "boardriders-co-jp:10631289110809:52412829696281": {
@@ -730,7 +730,7 @@
     "boardriders-co-jp:10631289635097:52412836282649": {
       "sale_price": "16500",
       "reference_price": "33000",
-      "sent_at": "2026-12-14T18:49:18+09:00",
+      "sent_at": "2026-12-23T10:55:25+09:00",
       "url": "https://boardriders.co.jp/products/n0452500?variant=52412836282649"
     },
     "boardriders-co-jp:9779335069977:49986664071449": {
@@ -1518,6 +1518,12 @@
       "reference_price": "3960",
       "sent_at": "2026-12-22T12:00:42+09:00",
       "url": "https://toffy.jp/products/hw-ds3?variant=51142601179410"
+    },
+    "cotopaxijapan:9246627659964:45993695150268": {
+      "sale_price": "16500",
+      "reference_price": "33000",
+      "sent_at": "2026-12-23T10:55:25+09:00",
+      "url": "https://cotopaxi.jp/products/fuego-down-vest-womens-sale26ss?variant=45993695150268"
     }
   },
   "last_digest": {
