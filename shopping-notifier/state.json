@@ -154,19 +154,19 @@
     "toffyjapan:10341148459282:52224229409042": {
       "sale_price": "605",
       "reference_price": "3828",
-      "sent_at": "2026-12-16T18:43:27+09:00",
+      "sent_at": "2026-12-24T11:06:04+09:00",
       "url": "https://toffy.jp/products/cu-k-cm1-bfsbe?variant=52224229409042"
     },
     "toffyjapan:10095230255378:51142588825874": {
       "sale_price": "2200",
       "reference_price": "8800",
-      "sent_at": "2026-12-16T18:43:27+09:00",
+      "sent_at": "2026-12-24T11:06:04+09:00",
       "url": "https://toffy.jp/products/fn12?variant=51142588825874"
     },
     "toffyjapan:10095236743442:51142624706834": {
       "sale_price": "980",
       "reference_price": "3850",
-      "sent_at": "2026-12-16T18:43:27+09:00",
+      "sent_at": "2026-12-24T11:06:04+09:00",
       "url": "https://toffy.jp/products/fn19?variant=51142624706834"
     },
     "phenixstore-com:8342001811760:45140211990832": {
@@ -970,7 +970,7 @@
     "championstore-jp:8129116995723:46325312684171": {
       "sale_price": "5060",
       "reference_price": "12650",
-      "sent_at": "2026-12-16T18:43:27+09:00",
+      "sent_at": "2026-12-24T11:06:04+09:00",
       "url": "https://championstore.jp/products/s22118?variant=46325312684171"
     },
     "boardriders-co-jp:10631285145881:52412801679641": {
@@ -1366,7 +1366,7 @@
     "phenixstore-com:9616661086512:49132453331248": {
       "sale_price": "3045",
       "reference_price": "8700",
-      "sent_at": "2026-12-03T02:10:01+09:00",
+      "sent_at": "2026-12-24T11:06:04+09:00",
       "url": "https://phenixstore.com/products/esm24gl14?variant=49132453331248"
     },
     "phenixstore-com:9954360426800:50132778746160": {
@@ -1524,6 +1524,12 @@
       "reference_price": "33000",
       "sent_at": "2026-12-23T10:55:25+09:00",
       "url": "https://cotopaxi.jp/products/fuego-down-vest-womens-sale26ss?variant=45993695150268"
+    },
+    "phenixstore-com:9954444214576:50132888092976": {
+      "sale_price": "9600",
+      "reference_price": "24000",
+      "sent_at": "2026-12-24T11:06:04+09:00",
+      "url": "https://phenixstore.com/products/esg252p93?variant=50132888092976"
     }
   },
   "last_digest": {
