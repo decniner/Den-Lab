@@ -1378,7 +1378,7 @@
     "championstore-jp:8129086193803:46324878540939": {
       "sale_price": "5060",
       "reference_price": "12650",
-      "sent_at": "2026-12-18T10:08:06+09:00",
+      "sent_at": "2026-12-25T11:02:21+09:00",
       "url": "https://championstore.jp/products/s11653?variant=46324878540939"
     },
     "ecoflow:15062073803119:53384583184751": {
@@ -1530,6 +1530,30 @@
       "reference_price": "24000",
       "sent_at": "2026-12-24T11:06:04+09:00",
       "url": "https://phenixstore.com/products/esg252p93?variant=50132888092976"
+    },
+    "phenixstore-com:8728701337904:46845284516144": {
+      "sale_price": "5600",
+      "reference_price": "14000",
+      "sent_at": "2026-12-25T11:02:21+09:00",
+      "url": "https://phenixstore.com/products/esa23wz55rc?variant=46845284516144"
+    },
+    "shop-orange-info:8596905132231:46086055559367": {
+      "sale_price": "3520",
+      "reference_price": "8800",
+      "sent_at": "2026-12-25T11:02:21+09:00",
+      "url": "https://shop-orange.info/products/1324-0759?variant=46086055559367"
+    },
+    "shop-orange-info:8760770855111:46743670161607": {
+      "sale_price": "3432",
+      "reference_price": "8580",
+      "sent_at": "2026-12-25T11:02:21+09:00",
+      "url": "https://shop-orange.info/products/1324-0907?variant=46743670161607"
+    },
+    "shop-orange-info:8602235011271:46119296794823": {
+      "sale_price": "3168",
+      "reference_price": "7920",
+      "sent_at": "2026-12-25T11:02:21+09:00",
+      "url": "https://shop-orange.info/products/1324-0265?variant=46119296794823"
     }
   },
   "last_digest": {
