@@ -250,7 +250,7 @@
     "toffyjapan:8889114067218:47440534405394": {
       "sale_price": "2000",
       "reference_price": "4400",
-      "sent_at": "2026-12-18T10:08:06+09:00",
+      "sent_at": "2026-12-25T11:02:23+09:00",
       "url": "https://toffy.jp/products/tb04-ffs?variant=47440534405394"
     },
     "toffyjapan:10095229665554:51142584533266": {
@@ -262,7 +262,7 @@
     "toffyjapan:10095229698322:51142584566034": {
       "sale_price": "1800",
       "reference_price": "3960",
-      "sent_at": "2026-12-18T10:08:06+09:00",
+      "sent_at": "2026-12-25T11:02:23+09:00",
       "url": "https://toffy.jp/products/hw-ds2?variant=51142584566034"
     },
     "toffyjapan:8927557124370:47553536983314": {
@@ -1462,7 +1462,7 @@
     "phenixstore-com:8682372497712:46755573858608": {
       "sale_price": "560",
       "reference_price": "1400",
-      "sent_at": "2026-12-18T10:08:06+09:00",
+      "sent_at": "2026-12-25T11:02:23+09:00",
       "url": "https://phenixstore.com/products/esg23so90?variant=46755573858608"
     },
     "cotopaxijapan:9246629396668:45992717287612": {
@@ -1554,12 +1554,24 @@
       "reference_price": "7920",
       "sent_at": "2026-12-25T11:02:21+09:00",
       "url": "https://shop-orange.info/products/1324-0265?variant=46119296794823"
+    },
+    "phenixstore-com:8684833374512:46759287816496": {
+      "sale_price": "1200",
+      "reference_price": "3000",
+      "sent_at": "2026-12-25T11:02:23+09:00",
+      "url": "https://phenixstore.com/products/esb23nw11?variant=46759287816496"
+    },
+    "phenixstore-com:8682371645744:46755567075632": {
+      "sale_price": "560",
+      "reference_price": "1400",
+      "sent_at": "2026-12-25T11:02:23+09:00",
+      "url": "https://phenixstore.com/products/esb23so81?variant=46755567075632"
     }
   },
   "last_digest": {
-    "date": "2026-12-24",
-    "coverage_key": "3825677a803c1692d2a030b78e34961245b99be8a07c73ba64039356cf82be16",
-    "completed_at": "2026-12-24T11:06:06+09:00",
-    "digest_hash": "434b5a66fe53b5bfdae00b27f2e1c1dfda342e453ce7a8c63653eeb911a78ccb"
+    "date": "2026-12-25",
+    "coverage_key": "01d5f55465527e096bd2207ddc519af34eb1dd7319e67eb3cab789d3ed2b5503",
+    "completed_at": "2026-12-25T11:02:23+09:00",
+    "digest_hash": "924332e3d29c9768db5d0b237b7b10a7269fffb0986a2a7bcc8ef253a782fb24"
   }
 }
