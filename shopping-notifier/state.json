@@ -130,7 +130,7 @@
     "ecoflow:7569353343137:52721651384687": {
       "sale_price": "40000",
       "reference_price": "88000",
-      "sent_at": "2026-12-19T10:01:33+09:00",
+      "sent_at": "2026-12-26T10:58:57+09:00",
       "url": "https://jp.ecoflow.com/products/river-2-pro-portable-power-station?variant=52721651384687"
     },
     "ecoflow:14718205198703:52003762471279": {
@@ -188,9 +188,9 @@
       "url": "https://phenixstore.com/products/poo-24052?variant=49016136302896"
     },
     "phenixstore-com:9616661709104:49132467192112": {
-      "sale_price": "2610",
+      "sale_price": "3480",
       "reference_price": "8700",
-      "sent_at": "2026-11-14T10:58:09+09:00",
+      "sent_at": "2026-12-26T10:58:57+09:00",
       "url": "https://phenixstore.com/products/esw24gl52?variant=49132467192112"
     },
     "toffyjapan:10095232319762:51142601113874": {
@@ -268,7 +268,7 @@
     "toffyjapan:8927557124370:47553536983314": {
       "sale_price": "1500",
       "reference_price": "3300",
-      "sent_at": "2026-12-18T10:08:06+09:00",
+      "sent_at": "2026-12-26T10:58:57+09:00",
       "url": "https://toffy.jp/products/tb04-fb?variant=47553536983314"
     },
     "toffyjapan:9036284985618:47879276134674": {
@@ -280,7 +280,7 @@
     "toffyjapan:9036283937042:47879273480466": {
       "sale_price": "1400",
       "reference_price": "3080",
-      "sent_at": "2026-12-18T10:08:06+09:00",
+      "sent_at": "2026-12-26T10:58:57+09:00",
       "url": "https://toffy.jp/products/tb02-mr?variant=47879273480466"
     },
     "toffyjapan:9036284035346:47879273611538": {
@@ -1566,12 +1566,18 @@
       "reference_price": "1400",
       "sent_at": "2026-12-25T11:02:23+09:00",
       "url": "https://phenixstore.com/products/esb23so81?variant=46755567075632"
+    },
+    "shop-orange-info:8772279599303:46781566812359": {
+      "sale_price": "2640",
+      "reference_price": "6600",
+      "sent_at": "2026-12-26T10:58:57+09:00",
+      "url": "https://shop-orange.info/products/1324-0921?variant=46781566812359"
     }
   },
   "last_digest": {
-    "date": "2026-12-25",
-    "coverage_key": "01d5f55465527e096bd2207ddc519af34eb1dd7319e67eb3cab789d3ed2b5503",
-    "completed_at": "2026-12-25T11:02:23+09:00",
-    "digest_hash": "924332e3d29c9768db5d0b237b7b10a7269fffb0986a2a7bcc8ef253a782fb24"
+    "date": "2026-12-26",
+    "coverage_key": "5a2fbc239ee64323dfa01663996839912baaaf2de4aa016fc8202160d785ad62",
+    "completed_at": "2026-12-26T10:58:57+09:00",
+    "digest_hash": "1c2e8db18d9a00edaff777548e24712ffaa0b0df9629f705c7e34974349a06c2"
   }
 }
