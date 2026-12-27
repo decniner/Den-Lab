@@ -142,7 +142,7 @@
     "ecoflow:14631174177135:51670338208111": {
       "sale_price": "8300",
       "reference_price": "16910",
-      "sent_at": "2026-12-20T09:19:22+09:00",
+      "sent_at": "2026-12-27T10:09:54+09:00",
       "url": "https://jp.ecoflow.com/products/ecoflow-rapid-magnetic-power-bank-5000mah-rapid-65w-gan?variant=51670338208111"
     },
     "ecoflow:15062073803119:53384583217519": {
@@ -976,7 +976,7 @@
     "boardriders-co-jp:10631285145881:52412801679641": {
       "sale_price": "88000",
       "reference_price": "176000",
-      "sent_at": "2026-12-20T09:19:22+09:00",
+      "sent_at": "2026-12-27T10:09:54+09:00",
       "url": "https://boardriders.co.jp/products/g0452500?variant=52412801679641"
     },
     "ecoflow:14684998762863:53522491933039": {
@@ -1572,12 +1572,18 @@
       "reference_price": "6600",
       "sent_at": "2026-12-26T10:58:57+09:00",
       "url": "https://shop-orange.info/products/1324-0921?variant=46781566812359"
+    },
+    "ecoflow:14793566257519:52234748395887": {
+      "sale_price": "34690",
+      "reference_price": "72800",
+      "sent_at": "2026-12-27T10:09:54+09:00",
+      "url": "https://jp.ecoflow.com/products/ecoflow-alternator-charger-600?variant=52234748395887"
     }
   },
   "last_digest": {
-    "date": "2026-12-26",
-    "coverage_key": "5a2fbc239ee64323dfa01663996839912baaaf2de4aa016fc8202160d785ad62",
-    "completed_at": "2026-12-26T10:58:57+09:00",
-    "digest_hash": "1c2e8db18d9a00edaff777548e24712ffaa0b0df9629f705c7e34974349a06c2"
+    "date": "2026-12-27",
+    "coverage_key": "f1609472e35f57a56694dd9ef3a4a14a5073e2f2640c0978c897277d8f201344",
+    "completed_at": "2026-12-27T10:09:54+09:00",
+    "digest_hash": "220bc704beb6b780fe67f66d126e2f411f41752c629c77fbc30cabf926b96ddc"
   }
 }
