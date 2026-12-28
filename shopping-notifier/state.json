@@ -346,7 +346,7 @@
     "cotopaxijapan:9246627201212:45992677146812": {
       "sale_price": "23100",
       "reference_price": "46200",
-      "sent_at": "2026-12-21T09:54:25+09:00",
+      "sent_at": "2026-12-28T10:51:52+09:00",
       "url": "https://cotopaxi.jp/products/fuego-down-jacket-womens-sale26ss?variant=45992677146812"
     },
     "merrell-jp:7268630593579:41168550395947": {
@@ -826,13 +826,13 @@
     "boardriders-co-jp:10631287374105:52412817342745": {
       "sale_price": "29700",
       "reference_price": "59400",
-      "sent_at": "2026-12-20T09:19:23+09:00",
+      "sent_at": "2026-12-28T10:51:52+09:00",
       "url": "https://boardriders.co.jp/products/g0652509?variant=52412817342745"
     },
     "boardriders-co-jp:10631288324377:52412823208217": {
       "sale_price": "25300",
       "reference_price": "50600",
-      "sent_at": "2026-12-21T09:54:25+09:00",
+      "sent_at": "2026-12-28T10:51:52+09:00",
       "url": "https://boardriders.co.jp/products/g0652516?variant=52412823208217"
     },
     "boardriders-co-jp:10631289143577:52412830056729": {
@@ -1414,7 +1414,7 @@
     "boardriders-co-jp:10631289143577:52412830089497": {
       "sale_price": "29700",
       "reference_price": "59400",
-      "sent_at": "2026-12-21T09:54:23+09:00",
+      "sent_at": "2026-12-28T10:51:52+09:00",
       "url": "https://boardriders.co.jp/products/h0652502?variant=52412830089497"
     },
     "phenixstore-com:9616660758832:49132448940336": {
@@ -1578,12 +1578,18 @@
       "reference_price": "72800",
       "sent_at": "2026-12-27T10:09:54+09:00",
       "url": "https://jp.ecoflow.com/products/ecoflow-alternator-charger-600?variant=52234748395887"
+    },
+    "boardriders-co-jp:10631288881433:52412827468057": {
+      "sale_price": "24750",
+      "reference_price": "49500",
+      "sent_at": "2026-12-28T10:51:52+09:00",
+      "url": "https://boardriders.co.jp/products/g1352507?variant=52412827468057"
     }
   },
   "last_digest": {
-    "date": "2026-12-27",
-    "coverage_key": "f1609472e35f57a56694dd9ef3a4a14a5073e2f2640c0978c897277d8f201344",
-    "completed_at": "2026-12-27T10:09:54+09:00",
-    "digest_hash": "220bc704beb6b780fe67f66d126e2f411f41752c629c77fbc30cabf926b96ddc"
+    "date": "2026-12-28",
+    "coverage_key": "69c058f578a7e2cd94cbd19cce7387c3bb163e4000495723f2b6efeaa98e0596",
+    "completed_at": "2026-12-28T10:51:52+09:00",
+    "digest_hash": "cb93c0e59e92c81844cfc080e986417f8c32ec19dff487ec4f11f7be905d73b3"
   }
 }
