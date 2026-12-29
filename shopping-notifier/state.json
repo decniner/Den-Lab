@@ -676,13 +676,13 @@
     "boardriders-co-jp:10631286587673:52412811247897": {
       "sale_price": "20900",
       "reference_price": "41800",
-      "sent_at": "2026-12-22T12:00:42+09:00",
+      "sent_at": "2026-12-29T13:08:09+09:00",
       "url": "https://boardriders.co.jp/products/erjtj03470?variant=52412811247897"
     },
     "boardriders-co-jp:10631288488217:52412824617241": {
       "sale_price": "20900",
       "reference_price": "41800",
-      "sent_at": "2026-12-22T12:00:42+09:00",
+      "sent_at": "2026-12-29T13:08:09+09:00",
       "url": "https://boardriders.co.jp/products/erjtj03472?variant=52412824617241"
     },
     "ecoflow:8095160795297:53470770168175": {
@@ -694,7 +694,7 @@
     "boardriders-co-jp:10631285047577:52412800925977": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-12-22T12:00:42+09:00",
+      "sent_at": "2026-12-29T13:08:09+09:00",
       "url": "https://boardriders.co.jp/products/erjtp03268?variant=52412800925977"
     },
     "boardriders-co-jp:10631287701785:52412819702041": {
@@ -1444,7 +1444,7 @@
     "boardriders-co-jp:10631287701785:52412820259097": {
       "sale_price": "19250",
       "reference_price": "38500",
-      "sent_at": "2026-12-22T12:00:44+09:00",
+      "sent_at": "2026-12-29T13:08:09+09:00",
       "url": "https://boardriders.co.jp/products/g0452506?variant=52412820259097"
     },
     "shop-orange-info:8599412539591:46796118917319": {
@@ -1599,9 +1599,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-28",
-    "coverage_key": "69c058f578a7e2cd94cbd19cce7387c3bb163e4000495723f2b6efeaa98e0596",
-    "completed_at": "2026-12-28T10:51:52+09:00",
-    "digest_hash": "cb93c0e59e92c81844cfc080e986417f8c32ec19dff487ec4f11f7be905d73b3"
+    "date": "2026-12-29",
+    "coverage_key": "5078878f70e9a417098152c5065c68830c4b9861502c372cb32d304883a374f8",
+    "completed_at": "2026-12-29T13:08:09+09:00",
+    "digest_hash": "308b81f32a4bed1ea4c42af09c97129981a37a15e7bb5522ea54b15debb7aea9"
   }
 }
