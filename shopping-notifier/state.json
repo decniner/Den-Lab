@@ -124,7 +124,7 @@
     "ecoflow:14684998762863:51809553744239": {
       "sale_price": "79990",
       "reference_price": "196020",
-      "sent_at": "2026-12-22T12:00:42+09:00",
+      "sent_at": "2026-12-29T13:08:07+09:00",
       "url": "https://jp.ecoflow.com/products/delta-3-1500-portable-power-station?variant=51809553744239"
     },
     "ecoflow:7569353343137:52721651384687": {
@@ -652,7 +652,7 @@
     "boardriders-co-jp:10631286489369:52412810789145": {
       "sale_price": "22000",
       "reference_price": "44000",
-      "sent_at": "2026-12-21T09:54:25+09:00",
+      "sent_at": "2026-12-29T13:08:07+09:00",
       "url": "https://boardriders.co.jp/products/erjtj03466?variant=52412810789145"
     },
     "boardriders-co-jp:10631285276953:52412802695449": {
@@ -844,7 +844,7 @@
     "boardriders-co-jp:10631285276953:52412802859289": {
       "sale_price": "21450",
       "reference_price": "42900",
-      "sent_at": "2026-12-21T09:54:25+09:00",
+      "sent_at": "2026-12-29T13:08:07+09:00",
       "url": "https://boardriders.co.jp/products/g0652511?variant=52412802859289"
     },
     "boardriders-co-jp:10631289110809:52412829729049": {
@@ -1432,7 +1432,7 @@
     "boardriders-co-jp:10631289307417:52412832481561": {
       "sale_price": "21450",
       "reference_price": "42900",
-      "sent_at": "2026-12-22T12:00:42+09:00",
+      "sent_at": "2026-12-29T13:08:07+09:00",
       "url": "https://boardriders.co.jp/products/h1352508?variant=52412832481561"
     },
     "cotopaxijapan:9246629396668:45992717222076": {
@@ -1584,6 +1584,18 @@
       "reference_price": "49500",
       "sent_at": "2026-12-28T10:51:52+09:00",
       "url": "https://boardriders.co.jp/products/g1352507?variant=52412827468057"
+    },
+    "phenixstore-com:9954360426800:50132778877232": {
+      "sale_price": "18400",
+      "reference_price": "46000",
+      "sent_at": "2026-12-29T13:08:07+09:00",
+      "url": "https://phenixstore.com/products/esm25ot33?variant=50132778877232"
+    },
+    "championstore-jp:8129116995723:46325312716939": {
+      "sale_price": "5060",
+      "reference_price": "12650",
+      "sent_at": "2026-12-29T13:08:07+09:00",
+      "url": "https://championstore.jp/products/s22118?variant=46325312716939"
     }
   },
   "last_digest": {
