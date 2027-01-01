@@ -232,13 +232,13 @@
     "toffyjapan:10095234187538:51142613270802": {
       "sale_price": "9600",
       "reference_price": "23100",
-      "sent_at": "2026-12-24T11:06:06+09:00",
+      "sent_at": "2027-01-01T11:22:57+09:00",
       "url": "https://toffy.jp/products/hw-vc2?variant=51142613270802"
     },
     "toffyjapan:10095236645138:51142624411922": {
       "sale_price": "1230",
       "reference_price": "2728",
-      "sent_at": "2026-12-24T11:06:06+09:00",
+      "sent_at": "2027-01-01T11:22:57+09:00",
       "url": "https://toffy.jp/products/hfn6?variant=51142624411922"
     },
     "toffyjapan:8883468894482:47419932508434": {
@@ -772,7 +772,7 @@
     "ecoflow:8095101517985:51971819471215": {
       "sale_price": "79800",
       "reference_price": "182600",
-      "sent_at": "2026-12-24T11:06:06+09:00",
+      "sent_at": "2027-01-01T11:22:57+09:00",
       "url": "https://jp.ecoflow.com/products/delta-3-portable-power-station?variant=51971819471215"
     },
     "boardriders-co-jp:10631288652057:52412825141529": {
@@ -1552,7 +1552,7 @@
     "shop-orange-info:8602235011271:46119296794823": {
       "sale_price": "3168",
       "reference_price": "7920",
-      "sent_at": "2026-12-25T11:02:21+09:00",
+      "sent_at": "2027-01-01T11:22:57+09:00",
       "url": "https://shop-orange.info/products/1324-0265?variant=46119296794823"
     },
     "phenixstore-com:8684833374512:46759287816496": {
@@ -1599,9 +1599,9 @@
     }
   },
   "last_digest": {
-    "date": "2026-12-31",
-    "coverage_key": "1a7c797813c02d3805bf6c40f1f4c8c35299ba299fdcd42448a576f5020b7459",
-    "completed_at": "2026-12-31T11:05:02+09:00",
-    "digest_hash": "b10849d7bec2ae6247178efb7bbb715e56938239ee25b93416646ec456f25164"
+    "date": "2027-01-01",
+    "coverage_key": "011168f885b0db6d3e0db624514022eb57e99bf11e2bd8d3f7dcc911d9f08442",
+    "completed_at": "2027-01-01T11:22:57+09:00",
+    "digest_hash": "3f55ce0faf2ba0835ee214bed18cdabac71df26b401ce0344f3c818e5b94901c"
   }
 }
