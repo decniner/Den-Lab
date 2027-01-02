@@ -130,7 +130,7 @@
     "ecoflow:7569353343137:52721651384687": {
       "sale_price": "40000",
       "reference_price": "88000",
-      "sent_at": "2026-12-26T10:58:57+09:00",
+      "sent_at": "2027-01-02T11:23:36+09:00",
       "url": "https://jp.ecoflow.com/products/river-2-pro-portable-power-station?variant=52721651384687"
     },
     "ecoflow:14718205198703:52003762471279": {
@@ -244,13 +244,13 @@
     "toffyjapan:8883468894482:47419932508434": {
       "sale_price": "10000",
       "reference_price": "22000",
-      "sent_at": "2026-12-24T11:06:06+09:00",
+      "sent_at": "2027-01-02T11:23:36+09:00",
       "url": "https://toffy.jp/products/k-gp1?variant=47419932508434"
     },
     "toffyjapan:8889114067218:47440534405394": {
       "sale_price": "2000",
       "reference_price": "4400",
-      "sent_at": "2026-12-25T11:02:23+09:00",
+      "sent_at": "2027-01-02T11:23:36+09:00",
       "url": "https://toffy.jp/products/tb04-ffs?variant=47440534405394"
     },
     "toffyjapan:10095229665554:51142584533266": {
@@ -268,7 +268,7 @@
     "toffyjapan:8927557124370:47553536983314": {
       "sale_price": "1500",
       "reference_price": "3300",
-      "sent_at": "2026-12-26T10:58:57+09:00",
+      "sent_at": "2027-01-02T11:23:36+09:00",
       "url": "https://toffy.jp/products/tb04-fb?variant=47553536983314"
     },
     "toffyjapan:9036284985618:47879276134674": {
@@ -1570,7 +1570,7 @@
     "shop-orange-info:8772279599303:46781566812359": {
       "sale_price": "2640",
       "reference_price": "6600",
-      "sent_at": "2026-12-26T10:58:57+09:00",
+      "sent_at": "2027-01-02T11:23:36+09:00",
       "url": "https://shop-orange.info/products/1324-0921?variant=46781566812359"
     },
     "ecoflow:14793566257519:52234748395887": {
@@ -1599,9 +1599,9 @@
     }
   },
   "last_digest": {
-    "date": "2027-01-01",
-    "coverage_key": "011168f885b0db6d3e0db624514022eb57e99bf11e2bd8d3f7dcc911d9f08442",
-    "completed_at": "2027-01-01T11:22:57+09:00",
-    "digest_hash": "3f55ce0faf2ba0835ee214bed18cdabac71df26b401ce0344f3c818e5b94901c"
+    "date": "2027-01-02",
+    "coverage_key": "9523b1fdd95d521426e3c6947d732464de56326762b8e62713009a35e3df63ee",
+    "completed_at": "2027-01-02T11:23:36+09:00",
+    "digest_hash": "e6ed4f82d401eac3e5fc13691aad838049b0a4a2f8f807fd8f8edbf40f4753d3"
   }
 }
